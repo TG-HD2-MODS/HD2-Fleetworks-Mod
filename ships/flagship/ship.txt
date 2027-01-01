@@ -50,6 +50,9 @@ cooldown 200
 
 # The war table on the bridge is the ship's own: 2.4 times as large as the game's, its top 1.16 m over the floor.
 table 2.4 1.16
+# Work branch: in the Super Destroyer's place, the bridge table on the game's own (0 15.5, floor 19.6). The table's size is not settled.
+replace
+origin 0 0.5 19.6
 
 # >>> rooms (written by ship.py)
 look tg/flagship/armory

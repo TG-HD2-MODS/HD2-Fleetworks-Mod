@@ -118,6 +118,12 @@ Steps:
 
 The SHIP TYPE button's new place (clear of CHANGE SHIP NAME) is on Shipyard's main and goes out with step 1.
 
+### Measured on the game's exported models (by Codex, 2027-01-01, not re-measured)
+- `se_destroyer_shiphub`: 60 wide, 38.5 high, 226 long; the origin about 102 from the stern and 13.5 over the bottom. In the exported files forward is -Z (+Y before the export swaps axes).
+- `se_destroyer_spacebattle`: 96 by 46 by 244, origin about 72 from the stern.
+- The hub hull carries left and right turrets (yaw, pitch, barrel), left and right rocket launchers, a voice node and five unnamed bones. The space-battle hull has 15 turrets, two thrusters and hellpod points.
+- So a stand-in has to be about this size and probably needs those points. Shipyard's `outside` line (branch claude/project-thread-n4nzt7, not tried) swaps the hub hull only.
+
 ### The outside hull (research by Gemini, 2027-01-01, not checked)
 - Probably seen in the FTL jump and the hellpod launch: `se_destroyer_spacebattle`, the full outside (about 244 m). `se_destroyer_shiphub` is the lighter hull by the ship area; whether cutscenes show it is unknown. `ship_destroyer` is probably not the outside ship. `se_destroyer/se_destroyer` is not in the installed game.
 - Ways: a patched resource (most likely to show in cutscenes, fixed for the session), `SetResourceOverride` (per ship, takes effect when the hull is next loaded, untried), a runtime swap (live, cutscene animation unlikely to follow).

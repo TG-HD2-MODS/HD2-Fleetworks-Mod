@@ -38,6 +38,13 @@ Shipyard Build 9 has its solid floors, its teleport, the moving of stations and 
 
 Seen 2027-01-01 with Shipyard 10 and Flagship 12: TG liked the table; F4 drew no menu (HellForge's overlay drew nothing that run, cause unknown), the camera dipped below the ship on leaving the table, and the table's top stayed blank. Shipyard 11 and Flagship 13 give the top its picture back (hidden only for the flat map) and log the camera's way out (`camera:` lines): open the map, look at the planet and the flat map, leave, and check F4.
 
+**Replacing the Super Destroyer: Shipyard Build 13 and Drill Hall Build 4**, not seen in the game yet. Choose Drill Hall with SHIP TYPE. Do not start a mission from it yet.
+
+- Walk the hall away from the table: are your feet on the floor, or do you float about half a metre? Anything invisible in the way?
+- Is anything of the old bridge visible, crew and lights included?
+- Does the map open and close without a jump?
+- Choose the Super Destroyer again: floor, walls, crew and terminals as always? Twice.
+
 New in Shipyard Build 12 and Flagship Build 14, not seen in the game yet:
 
 - Leaving the war table and opening it: does the camera stay above the floor, with no look at empty space?

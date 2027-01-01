@@ -111,7 +111,7 @@ How (a runtime switch, no patched level):
 - Open: the Flagship's table is 2.4 times the game's, and the map cannot be enlarged. In place it needs a game-size table (new bridge model) or the rooms shrunk while the flat map is open.
 
 Steps:
-1. [ ] Proving build with the Drill Hall (one room, the game's table): a `replace` word in ship.txt, `origin 0 -4.5 19.6`. In game: do you stand at floor height 19.6 or stay at the old bridge's 20.24, is anything of the old bridge visible or solid, does the map work, is the Super Destroyer normal again afterwards.
+1. [ ] Built (Shipyard Pre-Release Build 13, Drill Hall Pre-Release Build 4), waits for a test in the game. Proving build with the Drill Hall (one room, the game's table): a `replace` word in ship.txt, `origin 0 -4.5 19.6`. In game: do you stand at floor height 19.6 or stay at the old bridge's 20.24, is anything of the old bridge visible or solid, does the map work, is the Super Destroyer normal again afterwards.
 2. [ ] Flagship in place with a game-size table.
 3. [ ] Hellpods and launch.
 4. [ ] The outside hull.

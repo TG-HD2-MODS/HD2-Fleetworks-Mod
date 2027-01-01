@@ -2,7 +2,7 @@
   "format": 1,
   "id": "tg.drill-hall",
   "name": "Drill Hall",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A small ship for the Shipyard mod, and the example to copy for your own.",
   "gameplay": true
 }

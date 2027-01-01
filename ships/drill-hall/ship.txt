@@ -3,6 +3,10 @@ name Drill Hall
 about One big hall: the smallest ship there can be, to copy for your own.
 package tg/drill_hall/rooms
 
+# It takes the Super Destroyer's place, its war table where the game's own one stands: a first try of that.
+replace
+origin 0 -4.5 19.6
+
 # >>> rooms (written by ship.py)
 look tg/drill_hall/hall
 solid 0 20 -0.25 20.5 20.5 0.25

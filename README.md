@@ -1,3 +1,8 @@
+> [!CAUTION]
+> # PLEASE ASK ME BEFORE USING THIS OR ANY OF ITS CODE
+> ## THE MODS ARE UNFINISHED AND CONSTANTLY CHANGING
+> ## ALSO, PLEASE DON'T STEAL ANYTHING WITHOUT PERMISSION OR CREDIT
+
 # Fleetworks
 
 Ships for Helldivers 2, on HellForge. Each one takes the place of the inside of your Super Destroyer: you pick it, and buy it, from a menu in Ship Management. The first is the Flagship. More will follow.

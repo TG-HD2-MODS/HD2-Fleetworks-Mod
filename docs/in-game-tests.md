@@ -1,12 +1,15 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 15, Flagship Pre-Release Build 15
+## Waiting for a test: Shipyard Pre-Release Build 16, Flagship Pre-Release Build 16
 
-The Flagship now takes the Super Destroyer's place. To check:
-- Walk off right after boarding: nothing pulls you back.
-- Anything of the old bridge or its crew still to be seen or bumped into.
-- The war table: can you use it, does the ring cover any of the map or the planet, does the camera stay steady, is the Democracy Officer clear of the ring.
-- Choosing the Super Destroyer again leaves it as normal.
+- The bridge and concourse are lit well enough to see the floor, without glare.
+- No dark cylinders or arms left under the bridge ceiling.
+- The galactic map is no longer sunk inside the ring.
+- After going back to the Super Destroyer, the armory's weapons stay on their racks.
+
+## 2027-01-01, Shipyard Build 15, Flagship Build 15
+
+Seen in the game: boarding, the war table and map, an FTL jump from aboard, the officer clear of the ring, and back to a normal Super Destroyer all work. Wrong: bridge and concourse dark; dark cylinders of the old ship under the ceiling; the map sunk too deep in the ring; armory weapons fell off their racks after going back; the jump's cutscene shows the Super Destroyer.
 
 ## The ship: what has been seen in the game
 

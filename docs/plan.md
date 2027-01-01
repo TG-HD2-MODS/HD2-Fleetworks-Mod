@@ -112,7 +112,7 @@ How (a runtime switch, no patched level):
 
 Steps:
 1. [x] Drill Hall proving build: seen in the game 2027-01-01. The old walls are switched off, the camera stays put at the war table, and the Super Destroyer is normal afterwards. Boarding pulled a walking player back and some crew stayed; both fixed in Shipyard Pre-Release Build 14.
-2. [ ] Built (Shipyard and Flagship Pre-Release Build 15), waits for a test in the game. The Flagship's table is a wide ring round the game's table (the player's choice), made by `art/flagship/source/ring_table.py`, and the Democracy Officer steps back clear of it.
+2. [x] The Flagship in place, seen in the game 2027-01-01 (Build 15): it works. Build 16 follows up: brighter high rooms (`lamplight`), a lower ring so the map is not sunk in it, the old ceiling pieces by the table gone, armory weapons left on their racks.
 3. [ ] Hellpods and launch.
 4. [ ] The outside hull.
 

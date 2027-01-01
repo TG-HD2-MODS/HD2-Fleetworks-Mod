@@ -15,8 +15,8 @@ import numpy as np
 
 CX, CY = 0.0, 15.0       # middle of the table, ship coordinates
 HOLE = 1.32              # radius of the hole; its straight edges stay outside 1.3
-OUTER, TOP = 2.1, 1.1    # nothing of the ring is farther out or higher
-TALL = 0.945             # the old table is 1.158 high with its lit labels
+OUTER, TOP = 2.1, 0.75   # nothing of the ring is farther out or higher: well under the game's map, at 1.24
+TALL = 0.645             # the old table is 1.158 high with its lit labels
 PANEL = 2.80             # the old panels' distance from the middle
 OLD_REACH = 5.3          # the old table with its step in the floor
 STEP = ([4.78, 4.92, 5.09, 5.20], [1.86, 1.96, 2.03, 2.09])  # the floor step and its light: old radius, new radius
@@ -238,7 +238,7 @@ def ship_lines(path):
         if w[:1] == ["table"]:
             l = "table 1.8 1.16"
         elif l.startswith("# The war table on the bridge is the ship's own"):
-            l = "# The war table on the bridge is the game's, with a ring of the ship's own around it: 1.3 to 2.1 m from the middle, 1.1 m high."
+            l = "# The war table on the bridge is the game's, with a ring of the ship's own around it: 1.3 to 2.1 m from the middle, 0.75 m high."
         elif l.startswith("# Work branch:"):
             l = l.replace(" The table's size is not settled.", "")
         elif w[:1] == ["solid"]:

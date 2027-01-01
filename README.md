@@ -37,5 +37,4 @@ The heavy weapons, vehicles and stratagems that go with the Flagship are a mod o
 ## Credits
 
 - Made by TG.
-- Shipyard is built on the [Developer Section](https://github.com/riggs11/deck-crew-developer-section) by **Riggs**, its original author, and the **Deck Crew Modding Team**: standing on solid floors and walls, the teleport, moving the ship's stations, and places that open menus. This is a modified version of those parts, not the original. See [LICENSE](https://github.com/TG-HD2-MODS/HD2-Shipyard-Framework/blob/main/LICENSE) and [NOTICE](https://github.com/TG-HD2-MODS/HD2-Shipyard-Framework/blob/main/NOTICE).
 - Runs on HellForge.

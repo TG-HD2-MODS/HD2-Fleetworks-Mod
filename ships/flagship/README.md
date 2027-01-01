@@ -1,8 +1,8 @@
 # Flagship
 
-Pre-Release Build 14
+Pre-Release Build 15
 
-The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 8 or newer). HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
+The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 15 or newer). HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
 
 - Sixteen finished rooms, with lit screens, holograms and glass: bridge, briefing room, war council, concourse, armory, firing range, workshop, engineering, barracks, cryo bay, broadcast room, trophy hall, hellpod bay, hangar and two gun decks. The armory, the war table, the loadout and Ship Management work; the other rooms are places to walk through for now.
 - Places for eight hellpods. The game itself takes four players; more needs a mod that raises that number.

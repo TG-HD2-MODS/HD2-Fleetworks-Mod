@@ -1,5 +1,13 @@
 # Tests to do in the game
 
+## Waiting for a test: Shipyard Pre-Release Build 15, Flagship Pre-Release Build 15
+
+The Flagship now takes the Super Destroyer's place. To check:
+- Walk off right after boarding: nothing pulls you back.
+- Anything of the old bridge or its crew still to be seen or bumped into.
+- The war table: can you use it, does the ring cover any of the map or the planet, does the camera stay steady, is the Democracy Officer clear of the ring.
+- Choosing the Super Destroyer again leaves it as normal.
+
 ## The ship: what has been seen in the game
 
 **2026-12-25, Shipyard Build 3, Drill Hall Build 3, Flagship Build 8.** The player's words: "all 3 work really well". The logs of that run show:

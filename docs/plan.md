@@ -111,8 +111,8 @@ How (a runtime switch, no patched level):
 - Open: the Flagship's table is 2.4 times the game's, and the map cannot be enlarged. In place it needs a game-size table (new bridge model) or the rooms shrunk while the flat map is open.
 
 Steps:
-1. [ ] Built (Shipyard Pre-Release Build 13, Drill Hall Pre-Release Build 4), waits for a test in the game. Proving build with the Drill Hall (one room, the game's table): a `replace` word in ship.txt, `origin 0 -4.5 19.6`. In game: do you stand at floor height 19.6 or stay at the old bridge's 20.24, is anything of the old bridge visible or solid, does the map work, is the Super Destroyer normal again afterwards.
-2. [ ] Flagship in place. Prepared on branch claude/project-thread-n4nzt7 (`replace`, `origin 0 0.5 19.6`, passes ship.py check). Still open: the table. A large table around the game's would keep a game-size map in the middle, but its rim may keep the player from reaching the map; check that before choosing.
+1. [x] Drill Hall proving build: seen in the game 2027-01-01. The old walls are switched off, the camera stays put at the war table, and the Super Destroyer is normal afterwards. Boarding pulled a walking player back and some crew stayed; both fixed in Shipyard Pre-Release Build 14.
+2. [ ] Built (Shipyard and Flagship Pre-Release Build 15), waits for a test in the game. The Flagship's table is a wide ring round the game's table (the player's choice), made by `art/flagship/source/ring_table.py`, and the Democracy Officer steps back clear of it.
 3. [ ] Hellpods and launch.
 4. [ ] The outside hull.
 

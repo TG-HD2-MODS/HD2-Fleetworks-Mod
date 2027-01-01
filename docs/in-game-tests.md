@@ -4,7 +4,7 @@
 
 - The bridge and concourse are lit well enough to see the floor, without glare.
 - No dark cylinders or arms left under the bridge ceiling.
-- The galactic map is no longer sunk inside the ring.
+- The ring slopes smoothly down into the galactic map, with no step or gap.
 - After going back to the Super Destroyer, the armory's weapons stay on their racks.
 
 ## 2027-01-01, Shipyard Build 15, Flagship Build 15

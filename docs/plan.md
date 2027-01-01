@@ -117,3 +117,8 @@ Steps:
 4. [ ] The outside hull.
 
 The SHIP TYPE button's new place (clear of CHANGE SHIP NAME) is on Shipyard's main and goes out with step 1.
+
+### The outside hull (research by Gemini, 2027-01-01, not checked)
+- Probably seen in the FTL jump and the hellpod launch: `se_destroyer_spacebattle`, the full outside (about 244 m). `se_destroyer_shiphub` is the lighter hull by the ship area; whether cutscenes show it is unknown. `ship_destroyer` is probably not the outside ship. `se_destroyer/se_destroyer` is not in the installed game.
+- Ways: a patched resource (most likely to show in cutscenes, fixed for the session), `SetResourceOverride` (per ship, takes effect when the hull is next loaded, untried), a runtime swap (live, cutscene animation unlikely to follow).
+- Smallest test, after the walls test: a bright box in place of the hull before the ship loads, a log of which models appear; look out of a window, jump, drop.

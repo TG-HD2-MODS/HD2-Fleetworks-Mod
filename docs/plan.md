@@ -99,3 +99,21 @@ Today a new ship stands 480 m above the old one, which is still there. The way t
 - This plan and [the in-game tests](in-game-tests.md) are updated with each build.
 - Finished models go in `art/`.
 - The heavy weapons, vehicles and stratagems are a mod of their own, Siegeworks. Until 2027-01-01 the ships were in the same repo.
+
+## Replacing the Super Destroyer (asked 2027-01-01, in progress)
+
+The Flagship is to take the Super Destroyer's place, with the war table exactly where the game's table is (middle 0 15.5, floor 19.6, top 20.84), instead of floating above it. Choosing the Super Destroyer leaves everything as the game has it. Fallback while this is built: Shipyard Pre-Release Build 12 with Flagship Pre-Release Build 14.
+
+How (a runtime switch, no patched level):
+- The old rooms, crew and lights: moved out of sight with their places kept, and `UpdateUnit` after every move.
+- The old collision: switch the physics actors of the old ship's units off, and on again for the Super Destroyer. **Unproven**: HellForge switches actors off on corpses; nobody has shown it on static ship collision. If it fails: a patched `physics` resource (`bridge_collision` 9dfd0e3b5172e41c in archive fc5b6bff0db90aab, as Complex Operations does), which is fixed for the session.
+- Kept: the war table, its hologram, the map and its camera. Pods and launch stay vanilla until tested. The outside hull comes last (`se_destroyer_shiphub`, one unit).
+- Open: the Flagship's table is 2.4 times the game's, and the map cannot be enlarged. In place it needs a game-size table (new bridge model) or the rooms shrunk while the flat map is open.
+
+Steps:
+1. [ ] Proving build with the Drill Hall (one room, the game's table): a `replace` word in ship.txt, `origin 0 -4.5 19.6`. In game: do you stand at floor height 19.6 or stay at the old bridge's 20.24, is anything of the old bridge visible or solid, does the map work, is the Super Destroyer normal again afterwards.
+2. [ ] Flagship in place with a game-size table.
+3. [ ] Hellpods and launch.
+4. [ ] The outside hull.
+
+The SHIP TYPE button's new place (clear of CHANGE SHIP NAME) is on Shipyard's main and goes out with step 1.

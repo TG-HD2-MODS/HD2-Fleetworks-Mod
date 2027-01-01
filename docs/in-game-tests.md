@@ -36,6 +36,8 @@ Shipyard Build 9 has its solid floors, its teleport, the moving of stations and 
 
 ## The ship: next test, about ten minutes
 
+Seen 2027-01-01 with Shipyard 10 and Flagship 12: TG liked the table; F4 drew no menu (HellForge's overlay drew nothing that run, cause unknown), the camera dipped below the ship on leaving the table, and the table's top stayed blank. Shipyard 11 and Flagship 13 give the top its picture back (hidden only for the flat map) and log the camera's way out (`camera:` lines): open the map, look at the planet and the flat map, leave, and check F4.
+
 New in Shipyard Build 10 and Flagship Build 12, made after the test of 2027-01-01 and not seen in the game yet:
 
 - Walk the whole ship: can anything you do not see still stop you, and can you walk through anything you do see?

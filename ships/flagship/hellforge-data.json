@@ -69,6 +69,7 @@
         {"shader": "transparent", "name": "tg/flagship/glow_armory", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/armory.obj", "yUp": false, "unitSpace": true}},
         {"shader": "transparent", "name": "tg/flagship/glow_barracks", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/barracks.obj", "yUp": false, "unitSpace": true}},
         {"shader": "transparent", "name": "tg/flagship/glow_bridge", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/bridge.obj", "yUp": false, "unitSpace": true}},
+        {"shader": "transparent", "name": "tg/flagship/glow_bridge_map_cover", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/bridge_map_cover.obj", "yUp": false, "unitSpace": true}},
         {"shader": "transparent", "name": "tg/flagship/glow_briefing", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/briefing.obj", "yUp": false, "unitSpace": true}},
         {"shader": "transparent", "name": "tg/flagship/glow_broadcast", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/broadcast.obj", "yUp": false, "unitSpace": true}},
         {"shader": "transparent", "name": "tg/flagship/glow_concourse", "dxbc": "glow/glow.dxbc", "mesh": {"obj": "glow/concourse.obj", "yUp": false, "unitSpace": true}},

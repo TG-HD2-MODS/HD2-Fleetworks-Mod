@@ -26,7 +26,7 @@ One mod that holds every ship: the Flagship now, more later. The Flagship is to 
 - ✓ Shipyard Build 3, Drill Hall Build 3 and Flagship Build 8, all three seen working in the game on 2026-12-25
 - ✓ Shipyard Build 4 and Flagship Build 9: the Pelican's model asked of the game, Eagle One, the newest hull on the preview and the shop card
 - ✓ Shipyard Build 5: the galactic map opened from a new ship no longer goes to the old bridge. Opened three times in the game without errors
-- ▶ Shipyard Build 8 and Flagship Build 11: a war table of the Flagship's own, 2.4 times as large, with the planet's hologram and the galactic map over it. Written and checked outside the game, not seen in it yet
+- ✓ Shipyard Build 8 and Flagship Build 11, flown on 2027-01-01: a war table of the Flagship's own, 2.4 times as large, with the planet's hologram and the galactic map over it. Written and checked outside the game, not seen in it yet
 - ✓ Fly both ships: menu, solid floor, stations, going back
 - ○ The three aircraft in the hangar ([the test](in-game-tests.md))
 - ○ A mission from the Flagship and back, with its three strikes

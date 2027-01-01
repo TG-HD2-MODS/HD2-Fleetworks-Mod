@@ -23,10 +23,22 @@
 - Bug: from the hellpods below, "Go back up" failed five times in 7.5 seconds, and the ship was put away. Picking it again worked. The log does not say why. Three of the five tries fell while Shipyard's menu was open. Build 8 does not try while a menu is open, tries for longer and logs where the player is.
 - The player asked for a larger war table of the Flagship's own, in the place of the made-up one on the bridge. Shipyard Build 8 and Flagship Build 11.
 
+**2027-01-01, Shipyard Build 8, Flagship Build 11.** Seven minutes aboard, no crash. The log shows:
+
+- The large war table with the planet's hologram over it, and the galactic map opened and closed four times. About 1,836 units of the old ship, crew and vehicles among them, went out of sight each time.
+- The game's camera left the player after 0.06 s and was at the map after 0.86 s.
+- 86 to 122 frames a second, the longest frame 23 ms.
+- The Pelican, Eagle One and the Buzzard came up in the hangar.
+- On the way back 8 of 9 stations were put back; the log doesn't name the ninth.
+- Not tried: a mission, the strikes, the hellpod places.
+
+Shipyard Build 9 has its solid floors, its teleport, the moving of stations and the places to stand on written anew. It should play the same, so the first thing to look for is a difference.
+
 ## The ship: next test, about ten minutes
 
-With Shipyard Build 8, Flagship Build 11 and Buzzard Port switched on.
+With Shipyard Build 9, Flagship Build 11 and Buzzard Port switched on.
 
+0. Walk about: floors, walls, ramps and steps hold, nothing invisible is in the way, and the terminals, armory and officers came along.
 1. The large war table on the bridge. Is the planet's hologram over it, large, and is the game's small table gone? Can you use it from every side? Open the map, look around, zoom out, pick a planet, close it. Does the map fit the table, does the camera glide there and back smoothly, is anything of the old bridge left in view, and is the light in the room the same? Once more on the Drill Hall, which has the game's own table. The log has `table:`, `map:` and `map survey:` lines with the camera's place and timing.
 2. Walk to the hangar. Are the Pelican, Eagle One and the Buzzard there, the right way up, on the floor and inside their 29 by 29 m places? The log names each one.
 3. Stand on a hellpod's place, go down, launch a mission, come back. Are you brought aboard again?

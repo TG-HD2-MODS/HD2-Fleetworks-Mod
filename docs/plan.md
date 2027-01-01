@@ -1,0 +1,101 @@
+# Plan of action
+
+Updated 2027-01-01. ✓ done, ▶ under way, ○ to do.
+
+## The goal
+
+One mod that holds every ship: the Flagship now, more later. The Flagship is to a Super Destroyer what the Executor is to an Imperial Star Destroyer.
+
+- **The new ship replaces the Super Destroyer completely.** The end goal is that nothing of the old ship is left: not under the new one, not on the map, not from outside.
+- **More ships later**, without new code for each. What the game or HellForge can't do goes into [Shipyard](https://github.com/TG-HD2-MODS/HD2-Shipyard-Framework), the framework, where every ship can use it.
+
+## Where it stands
+
+| Part | Done | Not yet |
+|---|---|---|
+| Ship menu (Shipyard) | Works in the game: menu, swapping, stations, the way back | A mission from the ship and back |
+| Flagship inside | Works in the game: 16 finished rooms, 8 hellpod places, 4 working stations, the hangar | Its own large war table seen in the game; a use for the newer rooms |
+| Flagship outside | Finished hull model | Showing it in orbit, with the Super Destroyer gone |
+| Flagship strikes | Broadside, Siege Shell and Fire Curtain are written | Any run in the game |
+| Drill Hall | Works in the game | - |
+
+## The steps
+
+### 1. Prove the ship swap in the game ▶
+
+- ✓ Shipyard Build 3, Drill Hall Build 3 and Flagship Build 8, all three seen working in the game on 2026-12-25
+- ✓ Shipyard Build 4 and Flagship Build 9: the Pelican's model asked of the game, Eagle One, the newest hull on the preview and the shop card
+- ✓ Shipyard Build 5: the galactic map opened from a new ship no longer goes to the old bridge. Opened three times in the game without errors
+- ▶ Shipyard Build 8 and Flagship Build 11: a war table of the Flagship's own, 2.4 times as large, with the planet's hologram and the galactic map over it. Written and checked outside the game, not seen in it yet
+- ✓ Fly both ships: menu, solid floor, stations, going back
+- ○ The three aircraft in the hangar ([the test](in-game-tests.md))
+- ○ A mission from the Flagship and back, with its three strikes
+
+**Done when** a mission can be launched from the Flagship and brings you back aboard. Everything else about the ship builds on this. Rooms added by code hold up, so the ship's level doesn't have to be edited.
+
+### 2. Finish the flagship ○
+
+- ○ Find the ship seen in orbit and swap in the flagship's hull
+- ✓ Eagle One in the hangar, not seen in the game yet
+- ✓ The Spinal Lance and Final Protocol strikes (in Siegeworks, the gear mod, so any ship can call them)
+- ○ Set the price and the name
+- ✓ The 16 rooms at finished quality, with lit screens, holograms and glass: Flagship Build 10 with Shipyard Build 7, flown at about 115 to 125 frames a second
+- ○ Give the newer rooms something to do
+- ○ Two-player test: the host's ship, moved stations, late joiners
+
+### 3. The end goal: replace the Super Destroyer completely ○
+
+Today a new ship stands 480 m above the old one, which is still there. The way to be rid of it, to be proven one piece at a time:
+
+- ▶ Take what is seen of the old ship out of sight. Shipyard Build 5 does it while the galactic map is open, which is the first proof
+- ○ Put the new ship where the old one is, war table on war table, so the galactic map, the launch and every other scene with a fixed camera fit without a workaround
+- ○ Get rid of what stops the player on the old ship. It may not follow when the ship is moved
+- ○ The new hull in orbit in place of the old one (step 2)
+- ○ The game's own hellpods and launch scene in the new bay
+- ○ A way back to the Super Destroyer in the ship menu without loading the ship again
+
+### 4. More ships ○
+
+- ○ Several ships in one mod. Shipyard reads one `ship.txt` from each mod today, and a ship's purchase and the last ship flown are kept by the mod's id. It needs a folder and a key for each ship. The Flagship keeps the id `tg.flagship` and its key, so a purchase made now stays
+- ○ The second ship
+
+### 5. Release ○
+
+- ○ Co-op test
+- ○ First GitHub release, with the to-do list and the credits from the README in its description
+
+## The flagship
+
+- **Size:** 3,600 m long, about 21 times a Super Destroyer by the wikis' 170 m. The real size still has to be measured in the game.
+- **Rooms:** bridge, concourse, armory, engineering, barracks, trophy hall, briefing hall, war council, firing range, cryo and medical bay, stratagem workshop, broadcast studio, hellpod bay, hangar and two gun decks. [Map of the decks](pictures/flagship/decks/map.jpg).
+- **Hangar:** the Pelican, Eagle One, the Buzzard (needs the [Buzzard Port](https://github.com/TG-HD2-MODS/HD2-Buzzard-Port-Mod) mod) and one free place.
+- **Hellpods:** eight places. The game takes four players; more needs a separate mod on everyone's PC.
+- **How it is swapped in:** the rooms are added by code above the normal ship, which stays as it is, so no restart should be needed.
+
+| Strike | What it does | Drawback | Status |
+|---|---|---|---|
+| Flagship Broadside | 3 salvos of 10 heavy shells raking a line | 4-minute cooldown, wide spread | Written |
+| Siege Shell | One huge shell | 3-minute cooldown, 40 m shockwave | Written |
+| Fire Curtain | A wall of napalm across your throw | Blocks your own path too | Written |
+| Spinal Lance | The bow cannon carves a line of blasts | 2 uses, 3-second warm-up | Written, in the Siegeworks gear mod |
+| Final Protocol | A drilling missile and every gun aboard on one target | 1 use, 20-second warning | Written, in the Siegeworks gear mod |
+
+## Open decisions
+
+| Decision | Now | Needed by |
+|---|---|---|
+| The flagship's price | 200 medals and 60 super samples, a placeholder | Step 2, before anyone buys it for real |
+| The flagship's name | "SES Super Earth" on the hull, a placeholder | Step 2 |
+| Who can use the flagship's strikes | Anyone who bought them, from any ship | Step 2 |
+
+## Known limits and risks
+
+- **Launch and return scenes** are made for the normal ship and may look wrong from the flagship.
+- **The ship from outside** may turn out not to be swappable.
+
+## How the work is kept
+
+- Builds are named "Pre-Release Build N", counted separately for each ship and for Shipyard.
+- This plan and [the in-game tests](in-game-tests.md) are updated with each build.
+- Finished models go in `art/`.
+- The heavy weapons, vehicles and stratagems are a mod of their own, Siegeworks. Until 2027-01-01 the ships were in the same repo.

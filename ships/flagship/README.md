@@ -2,7 +2,7 @@
 
 Pre-Release Build 11
 
-A ship for the Shipyard mod, which it **requires** (Pre-Release Build 6 or newer). For HellForge 0.6.0-nightly.20261221.
+The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 8 or newer). From the next build on, HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
 
 - Sixteen finished rooms, with lit screens, holograms and glass: bridge, briefing room, war council, concourse, armory, firing range, workshop, engineering, barracks, cryo bay, broadcast room, trophy hall, hellpod bay, hangar and two gun decks. The armory, the war table, the loadout and Ship Management work; the other rooms are places to walk through for now.
 - Places for eight hellpods. The game itself takes four players; more needs a mod that raises that number.
@@ -18,7 +18,7 @@ Open Ship Management on your ship, click the SHIPS tab, then Flagship, then hold
 | 200 medals | Flagship Broadside |
 | 60 super samples | Siege Shell |
 
-Fire Curtain is an extra for 300 Forge Credits, on the Flagship page in the Acquisition Center. Once bought, the strikes can be used with any ship.
+Fire Curtain is an extra for 300 Forge Credits, on the mod's page in the Acquisition Center. Once bought, the strikes can be used with any ship.
 
 ## To do
 

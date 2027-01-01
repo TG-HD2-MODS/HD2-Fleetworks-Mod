@@ -38,12 +38,18 @@ Shipyard Build 9 has its solid floors, its teleport, the moving of stations and 
 
 Seen 2027-01-01 with Shipyard 10 and Flagship 12: TG liked the table; F4 drew no menu (HellForge's overlay drew nothing that run, cause unknown), the camera dipped below the ship on leaving the table, and the table's top stayed blank. Shipyard 11 and Flagship 13 give the top its picture back (hidden only for the flat map) and log the camera's way out (`camera:` lines): open the map, look at the planet and the flat map, leave, and check F4.
 
+New in Shipyard Build 12 and Flagship Build 14, not seen in the game yet:
+
+- Leaving the war table and opening it: does the camera stay above the floor, with no look at empty space?
+- The table when the map is closed: does it show the game's own galaxy map? The flat map: are the blue rings gone?
+- Ship Management: SHIP TYPE sits between the ship's name and CHANGE SHIP NAME, and only on the Destroyer tab. It follows Q, E and clicks on the tabs, so say if it hides or shows on the wrong one. The menu shows the Super Destroyer with the game's long hologram.
+- Not fixed yet: the flat map reaches past the table's rim, and the table cuts off the bottom of the planet.
+
 New in Shipyard Build 10 and Flagship Build 12, made after the test of 2027-01-01 and not seen in the game yet:
 
 - Walk the whole ship: can anything you do not see still stop you, and can you walk through anything you do see?
 - The galactic map: is the war table's blue and white top gone, and does the map lie level with the table?
 - The planet view: is any wall in the way, and does closing the map look smooth?
-- Ship Management: is SHIPS the fifth tab, after Vehicle Customization, with the E key beside it?
 - Ship Management's own terminal: does it still open, with only one screen moved aboard?
 
 With Shipyard Build 10, Flagship Build 12 and Buzzard Port switched on.

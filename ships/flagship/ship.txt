@@ -71,7 +71,6 @@ look tg/flagship/workshop
 glow tg/flagship/glow_armory
 glow tg/flagship/glow_barracks
 glow tg/flagship/glow_bridge
-glow tg/flagship/glow_bridge_map_cover
 glow tg/flagship/glow_briefing
 glow tg/flagship/glow_broadcast
 glow tg/flagship/glow_concourse

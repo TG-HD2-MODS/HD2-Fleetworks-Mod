@@ -1,6 +1,6 @@
 # Flagship
 
-Pre-Release Build 13
+Pre-Release Build 14
 
 The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 8 or newer). HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
 
@@ -11,7 +11,7 @@ The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-R
 
 ## Buying it
 
-Open Ship Management on your ship, click the SHIPS tab, then Flagship, then hold the mouse on PURCHASE. It costs both of these, and each brings a strike:
+Open Ship Management on your ship, click SHIP TYPE above CHANGE SHIP NAME (or press F4), then Flagship, then hold the mouse on PURCHASE. It costs both of these, and each brings a strike:
 
 | Price | Comes with |
 |---|---|

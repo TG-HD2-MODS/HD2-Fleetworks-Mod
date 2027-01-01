@@ -36,7 +36,15 @@ Shipyard Build 9 has its solid floors, its teleport, the moving of stations and 
 
 ## The ship: next test, about ten minutes
 
-With Shipyard Build 9, Flagship Build 11 and Buzzard Port switched on.
+New in Shipyard Build 10 and Flagship Build 12, made after the test of 2027-01-01 and not seen in the game yet:
+
+- Walk the whole ship: can anything you do not see still stop you, and can you walk through anything you do see?
+- The galactic map: is the war table's blue and white top gone, and does the map lie level with the table?
+- The planet view: is any wall in the way, and does closing the map look smooth?
+- Ship Management: is SHIPS the fifth tab, after Vehicle Customization, with the E key beside it?
+- Ship Management's own terminal: does it still open, with only one screen moved aboard?
+
+With Shipyard Build 10, Flagship Build 12 and Buzzard Port switched on.
 
 0. Walk about: floors, walls, ramps and steps hold, nothing invisible is in the way, and the terminals, armory and officers came along.
 1. The large war table on the bridge. Is the planet's hologram over it, large, and is the game's small table gone? Can you use it from every side? Open the map, look around, zoom out, pick a planet, close it. Does the map fit the table, does the camera glide there and back smoothly, is anything of the old bridge left in view, and is the light in the room the same? Once more on the Drill Hall, which has the game's own table. The log has `table:`, `map:` and `map survey:` lines with the camera's place and timing.

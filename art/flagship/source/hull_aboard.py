@@ -53,3 +53,5 @@ rest = [l for l in lines if not l.startswith("outside ")]
 rest[at:at] = [f"outside {SPACE}/aboard_{u} {AT}" for u in UNITS]
 text.write_text("\n".join(rest) + "\n")
 print(len(UNITS), "units,", len(seen), "materials")
+import hull_clear
+hull_clear.main(SHIP)

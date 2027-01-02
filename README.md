@@ -23,7 +23,7 @@ Ships for Helldivers 2, on HellForge. Each one takes the place of the inside of 
 
 | Ship | What it is | Status |
 |---|---|---|
-| [Flagship](ships/flagship/README.md) | A 3,600 m flagship: fourteen rooms, eight hellpod places, a hangar and three orbital strikes | Pre-Release Build 25, Build 24 seen in the game |
+| [Flagship](ships/flagship/README.md) | A 3,600 m flagship: fourteen rooms, eight hellpod places, a hangar and three orbital strikes | Pre-Release Build 26, Build 25 seen in the game |
 | [Drill Hall](ships/drill-hall/README.md) | A small free ship for testing, and the example to copy for new ships. A mod of its own | Pre-Release Build 4, works in the game |
 
 Up to Build 11 the Flagship is called Flagship in HellForge's list of mods. From Build 12 on it is called Fleetworks there. It is the same mod, so what you bought stays yours.

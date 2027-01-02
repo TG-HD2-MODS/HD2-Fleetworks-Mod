@@ -1,11 +1,17 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 30, Flagship Pre-Release Build 25
+## Waiting for a test: Shipyard Pre-Release Build 31, Flagship Pre-Release Build 26
 
-- Light: medium in every room, bright in the hangar, and on the bridge from the front windows. Any room too dark, too bright, or light coming through a wall?
-- The frame rate, in the hangar most of all.
-- Eight Eagles hang from two rails, four Buzzards stand on their legs.
-- The cursor staying on screen after the ship menu, and the pod launch view: still open.
+- After swapping back to the Super Destroyer, walk to the rear: nothing invisible in the way.
+- No gray sheet over the launch bay stairs or the hangar door.
+- Between the side consoles on the bridge: can you walk through?
+- Light: the bridge windows softer and the rear half lit; the hangar floor and craft; the launch bay and trophy hall.
+- Boarding and pod launch: the screen goes black while the view flies to the old ship and back.
+- Last, and on its own: F4, OPTIONS, LAUNCH SHOT SHIP on, then a pod launch. The game may stop; if so, turn it off again (the setting is `launch_shot` in Shipyard's settings file).
+
+## 2027-01-02, Shipyard Build 30, Flagship Build 25
+
+Right: the hall's light, eight Eagles, four Buzzards on their legs, both swaps without a crash, the SHIPS menu. Wrong: a gray sheet across the launch bay stairs and the hangar door (the outside hull ran through the rooms); invisible walls on the Super Destroyer after swapping back; no way between two bridge consoles; the window light glared and the bridge was black behind it; the hangar floor and the craft nearly black; the launch bay and trophy hall dim.
 
 ## 2027-01-02, Shipyard Build 29, Flagship Build 24
 

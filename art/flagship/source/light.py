@@ -15,7 +15,7 @@ import numpy as np
 SHIP = pathlib.Path(__file__).resolve().parents[3] / "ships" / "flagship"
 GAME = (26.0, 6.0)        # the ship's "lamplight": reach and strength of a lamp that names none
 MOST = 256                # the lamps Shipyard takes
-HEIGHT = {"hangar": 10.0, "hellpod_bay": 8.0}   # over the floor; the others 7, or what the room lets
+HEIGHT = {"hangar": 7.0, "hellpod_bay": 8.0}   # over the floor; the others 7, or what the room lets
 LEAST_LAMPS = 8
 # one fore and one aft of each hanging Eagle, about 2 m above it (reach, strength)
 EAGLES = [[x, y, 17.0, 14.0, 10.0] for x in (-14.0, -31.5, -49.0, -66.5) for y in (-215.0, -203.0, -167.0, -155.0)]

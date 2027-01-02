@@ -20,7 +20,7 @@ GAME = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8-sig"))
 SHIP = Path(sys.argv[3] if len(sys.argv) > 3 else "ships/flagship")
 SPACE = "tg/flagship"
 UNIT = "content/cutscenes/cutscene_destroyer/cutscene_destroyer"
-MOVED = (0.0, 14.0, 45.0)
+MOVED = (0.0, 28.0, 46.1)
 
 
 def thin(name):
@@ -149,10 +149,12 @@ def main():
 
     # The hull hangs on cog001_jnt: the game's cannons, hellpod latches and thrusters hang under it, so the shots' animations
     # carry them all together. (g_cutscene_destroyer, used before, is only where the meshes are listed: it never moves, and
-    # the ship flew away without its hull.) MOVED is from where the hull stands in scene_launch, glTF axes (x, up, forward):
-    # its engines at the thrusters, and its belly just above the hellpod latches so that a pod leaves from under it.
+    # the ship flew away without its hull.) The game's ship in this unit has its bow at glTF +Z, the other way round from
+    # se_destroyer_spacebattle, which scene_launch's hull was matched to: so the hull is turned half round. The hellpod
+    # latches are moved by the clips themselves and cannot be moved from here, so MOVED puts the command deck's pod bay on
+    # them, its underside just above. That leaves the engines well ahead of the unit's thruster joints.
     (holder,) = [i for i, n in enumerate(nodes) if n["name"] == "cog001_jnt"]
-    moved = np.eye(4)
+    moved = np.diag([-1.0, 1.0, -1.0, 1.0])
     moved[:3, 3] = MOVED
     back = np.linalg.inv(world(holder)) @ moved
     scale = np.linalg.norm(back[:3, :3], axis=0)

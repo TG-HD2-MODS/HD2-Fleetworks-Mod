@@ -1,12 +1,16 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 27, Flagship Pre-Release Build 23
+## Waiting for a test: Shipyard Pre-Release Build 28, Flagship Pre-Release Build 23
 
 - The rooms can be seen in. F4, Options, ROOM LIGHT changes at once: off, low, normal (the setting it starts with), bright. Which looks right?
 - Two Eagles hang from the rail and two Buzzards stand on their legs.
 - One pod launch. The camera is not fixed yet: the log's `watch:` lines say which cameras it uses and where they are.
 - An FTL jump and the launch's outside shot still show the Super Destroyer.
 - Coming back from a mission, the screen stays black until you stand on the Flagship.
+
+## 2027-01-02, Shipyard Build 27, Flagship Build 23
+
+Crashed while the ship loaded: the launch camera logging asked the game about a unit it could not handle. Fixed in Shipyard Build 28.
 
 ## 2027-01-02, Shipyard Build 25, Flagship Build 22
 

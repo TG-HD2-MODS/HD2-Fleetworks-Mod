@@ -20,6 +20,7 @@ GAME = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8-sig"))
 SHIP = Path(sys.argv[3] if len(sys.argv) > 3 else "ships/flagship")
 SPACE = "tg/flagship"
 UNIT = "content/cutscenes/cutscene_destroyer/cutscene_destroyer"
+MOVED = (0.0, 14.0, 45.0)
 
 
 def thin(name):
@@ -146,9 +147,14 @@ def main():
         above = [k for k, n in enumerate(nodes) if i in n.get("children", [])]
         return world(above[0]) @ local if above else local
 
-    # the hull hangs on the joint the game's own hull hangs on, placed so that at rest it stands as it did in scene_launch
-    (holder,) = [i for i, n in enumerate(nodes) if n["name"] == "g_cutscene_destroyer"]
-    back = np.linalg.inv(world(holder))
+    # The hull hangs on cog001_jnt: the game's cannons, hellpod latches and thrusters hang under it, so the shots' animations
+    # carry them all together. (g_cutscene_destroyer, used before, is only where the meshes are listed: it never moves, and
+    # the ship flew away without its hull.) MOVED is from where the hull stands in scene_launch, glTF axes (x, up, forward):
+    # its engines at the thrusters, and its belly just above the hellpod latches so that a pod leaves from under it.
+    (holder,) = [i for i, n in enumerate(nodes) if n["name"] == "cog001_jnt"]
+    moved = np.eye(4)
+    moved[:3, 3] = MOVED
+    back = np.linalg.inv(world(holder)) @ moved
     scale = np.linalg.norm(back[:3, :3], axis=0)
     assert np.allclose(scale, 1, atol=1e-3), "the holding joint is scaled"
     turn, at = quaternion(back[:3, :3]), [float(v) for v in back[:3, 3]]

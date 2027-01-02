@@ -1,8 +1,12 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 19, Flagship Pre-Release Build 19
+## Waiting for a test: Shipyard Pre-Release Build 20, Flagship Pre-Release Build 19
 
-- After going back to the Super Destroyer, the armory's guns are on their racks. What hangs on the armory's wall is now only hidden, never moved.
+- After going back to the Super Destroyer, the armory's guns are on their racks, and no green speaker box or white block shows at the armory. The log's `armory:` lines say when anything still fell.
+
+## 2027-01-02, Shipyard Build 19, Flagship Build 19
+
+Wrong: armory guns still fall after going back, as far as in Build 18 though no longer moved; things the game keeps hidden (a green speaker box, a white block) showed at the armory, because the mod showed everything on that wall again.
 
 ## 2027-01-01, Shipyard Build 18, Flagship Build 18
 

@@ -68,6 +68,8 @@ outside tg/flagship/aboard_bow_gun 0 1137.5 423.6
 # The bridge is 14 m high and the game's lamp did not reach its floor: seen dark in the game, 2027-01-01.
 # Outside the block below, which "ship.py art" writes anew.
 lamplight 26 6
+# A test of the game's own lamp strength in one room: lamps inside this box (x0 y0 x1 y1) take the strength ROOM LIGHT says.
+lamptest -12 -90 12 0
 
 # >>> rooms (written by ship.py)
 look tg/flagship/armory

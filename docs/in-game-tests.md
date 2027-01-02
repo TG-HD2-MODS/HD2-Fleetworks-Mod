@@ -1,12 +1,15 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 28, Flagship Pre-Release Build 23
+## Waiting for a test: Shipyard Pre-Release Build 29, Flagship Pre-Release Build 24
 
-- The rooms can be seen in. F4, Options, ROOM LIGHT changes at once: off, low, normal (the setting it starts with), bright. Which looks right?
-- Two Eagles hang from the rail and two Buzzards stand on their legs.
-- One pod launch. The camera is not fixed yet: the log's `watch:` lines say which cameras it uses and where they are.
-- An FTL jump and the launch's outside shot still show the Super Destroyer.
-- Coming back from a mission, the screen stays black until you stand on the Flagship.
+- Light test, in the long hall outside the bridge only: F4, Options, ROOM LIGHT changes at once: as before, low, medium (the setting it starts with), high. Which looks right, and does it light the Helldiver too?
+- The frame rate there.
+- One pod launch: the log's `watch:` lines say where the view goes.
+- The cursor staying on screen after the ship menu: the log's `pointer:` lines.
+
+## 2027-01-02, Shipyard Build 28, Flagship Build 23
+
+Right: no crash; the hanging Eagles and the Buzzards' legs; a pod launch; the screen black until the player is aboard again. Wrong: "the light is terrible" (the fill light: flat, and it does not light characters or craft); the cursor stays on screen after swapping ships. Wanted: many more hanging Eagles, two more Buzzards.
 
 ## 2027-01-02, Shipyard Build 27, Flagship Build 23
 

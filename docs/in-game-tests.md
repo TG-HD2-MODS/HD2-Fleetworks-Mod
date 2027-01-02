@@ -1,7 +1,8 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 22, Flagship Pre-Release Build 21
+## Waiting for a test: Shipyard Pre-Release Build 23, Flagship Pre-Release Build 21
 
+- From aboard, an FTL jump and a pod launch. Nothing changes on screen yet: the log's `scene:` lines say which of the game's ship models each scene spawns.
 - After going back, all the armory's guns hang, the right panel's lowest one too.
 - The hangar's floor and parked craft are lit, and the bridge and rooms are brighter again.
 

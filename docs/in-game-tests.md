@@ -1,8 +1,14 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 20, Flagship Pre-Release Build 19
+## Waiting for a test: Shipyard Pre-Release Build 21, Flagship Pre-Release Build 20
 
-- After going back to the Super Destroyer, the armory's guns are on their racks, and no green speaker box or white block shows at the armory. The log's `armory:` lines say when anything still fell.
+- After going back to the Super Destroyer, the armory's guns stay on their racks (they are left non-solid).
+- The hangar is about twice as wide and longer, with nothing where the gun decks and their doors were.
+- From the bridge's windows, the floor glass and the hangar mouth, the hull is the Flagship's full-size one and does not poke into any room. Watch the frame rate.
+
+## 2027-01-02, Shipyard Build 20, Flagship Build 19
+
+Right: the stray boxes are gone. Wrong: armory guns still fall. The log's `armory:` lines: nothing moved while the old ship was away; they moved 0.6 s after it came back, a tenth of a second after being made solid.
 
 ## 2027-01-02, Shipyard Build 19, Flagship Build 19
 

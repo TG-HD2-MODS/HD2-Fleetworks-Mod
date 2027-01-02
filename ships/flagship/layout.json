@@ -58,28 +58,12 @@
    "height": 22
   },
   "hangar": {
-   "x0": -45,
-   "x1": 45,
-   "y0": -270,
+   "x0": -80,
+   "x1": 80,
+   "y0": -285,
    "y1": -150,
    "floor": -4,
    "height": 28
-  },
-  "gun_deck_port": {
-   "x0": -70,
-   "x1": -48,
-   "y0": -262,
-   "y1": -158,
-   "floor": -4,
-   "height": 14
-  },
-  "gun_deck_starboard": {
-   "x0": 48,
-   "x1": 70,
-   "y0": -262,
-   "y1": -158,
-   "floor": -4,
-   "height": 14
   },
   "briefing": {
    "x0": -62,
@@ -200,26 +184,6 @@
    "width": 16,
    "height": 9,
    "wall_along": "x"
-  },
-  {
-   "from": "hangar",
-   "to": "gun_deck_port",
-   "x": -46.5,
-   "y": -210,
-   "floor": -4,
-   "width": 10,
-   "height": 6,
-   "wall_along": "y"
-  },
-  {
-   "from": "hangar",
-   "to": "gun_deck_starboard",
-   "x": 46.5,
-   "y": -210,
-   "floor": -4,
-   "width": 10,
-   "height": 6,
-   "wall_along": "y"
   },
   {
    "from": "bridge",
@@ -350,5 +314,117 @@
    -137,
    -4
   ]
- ]
+ ],
+ "parking": {
+  "pelican": {
+   "at": [
+    23,
+    -181,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "eagle_1": {
+   "at": [
+    -23,
+    -181,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "buzzard": {
+   "at": [
+    -23,
+    -239,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "spare": {
+   "at": [
+    23,
+    -239,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "eagle_2": {
+   "at": [
+    -58,
+    -181,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "buzzard_2": {
+   "at": [
+    -58,
+    -239,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "bay_7": {
+   "at": [
+    58,
+    -181,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "bay_8": {
+   "at": [
+    58,
+    -239,
+    -4
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  }
+ },
+ "stand": {
+  "war_table": [
+   0,
+   15,
+   0
+  ],
+  "armory": [
+   -27.8,
+   -24,
+   0
+  ],
+  "ship_management": [
+   30,
+   -12.4,
+   0.25
+  ],
+  "stratagem_loadout": [
+   0,
+   -104.8,
+   -4
+  ]
+ }
 }

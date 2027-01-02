@@ -9,7 +9,7 @@ Ships for Helldivers 2, on HellForge. Each one takes the place of the inside of 
 
 **It requires [Shipyard](https://github.com/TG-HD2-MODS/HD2-Shipyard-Framework)**, the framework that swaps the ship. For HellForge 0.6.0-nightly.20261221 (SDK 23, game build 25480438). In co-op everyone needs the same mods.
 
-**Status:** early work in progress, no release yet. The menu, the swap and the Flagship's sixteen rooms work in the game. The ship's outside is not swapped yet.
+**Status:** early work in progress, no release yet. The menu, the swap and the Flagship's rooms work in the game. The full-size outside seen from aboard is new and not seen in the game yet.
 
 **The plan: [docs/plan.md](docs/plan.md).** It has what is done, what comes next and what is still open.
 
@@ -23,7 +23,7 @@ Ships for Helldivers 2, on HellForge. Each one takes the place of the inside of 
 
 | Ship | What it is | Status |
 |---|---|---|
-| [Flagship](ships/flagship/README.md) | A 3,600 m flagship: sixteen rooms, eight hellpod places, a hangar and three orbital strikes | Pre-Release Build 14, Build 13 seen in the game |
+| [Flagship](ships/flagship/README.md) | A 3,600 m flagship: fourteen rooms, eight hellpod places, a hangar and three orbital strikes | Pre-Release Build 20, Build 19 seen in the game |
 | [Drill Hall](ships/drill-hall/README.md) | A small free ship for testing, and the example to copy for new ships. A mod of its own | Pre-Release Build 4, works in the game |
 
 Up to Build 11 the Flagship is called Flagship in HellForge's list of mods. From Build 12 on it is called Fleetworks there. It is the same mod, so what you bought stays yours.

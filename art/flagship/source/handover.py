@@ -21,9 +21,12 @@ by_room = {}
 for l in json.loads((src / "lamps.json").read_text()): by_room.setdefault(l["room"], []).append(l)
 # The bridge's own lamps hang 13 m up and left its floor dark in the game (Build 17): a second, lower layer lights it.
 fill = [{"at": [x, y, 7.0]} for y in (4.0, 13.0, 22.0, 31.0) for x in (-15.0, -5.0, 5.0, 15.0)]
-lamps = []   # the framework takes 256 at most: an equal share for each room, spread evenly
-for v in by_room.values():
-    v.sort(key=lambda l: (l["at"][1], l["at"][0])); n = min((256 - len(fill)) // len(by_room), len(v)); lamps += [v[i * len(v) // n] for i in range(n)]
+lamps = []   # the framework takes 256 at most: a share for each room, three for the hangar, spread evenly
+shares = {r: 3 if r == "hangar" else 1 for r in by_room}   # the hangar is several rooms' worth of floor
+for r, v in by_room.items():
+    v.sort(key=lambda l: (l["at"][1], l["at"][0])); n = min((256 - len(fill)) * shares[r] // sum(shares.values()), len(v)); lamps += [v[i * len(v) // n] for i in range(n)]
+spare = [l for l in by_room.get("hangar", []) if l not in lamps]   # what small rooms leave of the 256 lights the hangar further
+n = min(256 - len(fill) - len(lamps), len(spare)); lamps += [spare[i * len(spare) // n] for i in range(n)]
 lamps += fill
 (out / "lamps.json").write_text(json.dumps([l["at"] for l in lamps]))
 rng = np.random.default_rng(3); N = 512
@@ -34,6 +37,7 @@ scratch = np.zeros((N, N))
 for _ in range(60):
     y, x, l = rng.integers(0, N), rng.integers(0, N), rng.integers(10, 90); scratch[y, np.arange(x, x + l) % N] = rng.random() * .5
 for name in sorted(used):
+    if name not in MATS: continue   # a picture material: its textures come with the art
     hexa, metal, rough, emit = MATS[name]; c = np.array([int(hexa[i:i + 2], 16) for i in (0, 2, 4)], float)
     k = 0 if emit else 1
     shade = 1 + k * (low * .16 + grain * .05 + scratch * .18)

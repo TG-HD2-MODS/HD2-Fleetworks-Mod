@@ -133,7 +133,7 @@ The SHIP TYPE button's new place (clear of CHANGE SHIP NAME) is on Shipyard's ma
 
 ### The hull at full size round the rooms (ON HOLD since 2027-01-02, TG: wait for the word)
 
-While aboard, put the hull at its own size, so that its command deck's front glass is at the bridge's windows. The whole interior then lies inside the command deck hung under the stern (its slab is about 82 m thick, 216 to 412 wide and 540 long; the rooms span about 98 by 310 m and under 35 m high). This replaces the 226 m copy inside the ship.
+While aboard, put the hull at its own size, so that its command deck's front glass is at the bridge's windows. The whole interior then lies inside the command deck hung under the stern (its slab is about 82 m thick, 216 to 412 wide and 540 long; the rooms span about 98 by 310 m and under 35 m high). This replaces the 226 m copy inside the ship. Done in Flagship Build 20 (art/flagship/source/hull_aboard.py, five units), not seen in the game yet.
 
 - Position: the deck's front is design y -1078 to -1101 in art/flagship/source/exterior.py (after `hang`), the bridge's windows are at the front of layout.json's bridge. Line them up and check with renders from inside the bridge.
 - Model: a cut-down copy of flagship/final/2k (1.8 million triangles there; aim at about 200 to 300 thousand and under 30 MB), cut clear of every room as hull_standin.py does.

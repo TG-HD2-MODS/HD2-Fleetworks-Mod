@@ -1283,4 +1283,20 @@ lamp 70 -55.2 11.25
 lamp -46.5 -210 1.9
 lamp 46.5 -210 1.9
 lamp 0 -148 4.9
+lamp -15 4 7
+lamp -5 4 7
+lamp 5 4 7
+lamp 15 4 7
+lamp -15 13 7
+lamp -5 13 7
+lamp 5 13 7
+lamp 15 13 7
+lamp -15 22 7
+lamp -5 22 7
+lamp 5 22 7
+lamp 15 22 7
+lamp -15 31 7
+lamp -5 31 7
+lamp 5 31 7
+lamp 15 31 7
 # <<< rooms

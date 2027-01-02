@@ -1,11 +1,14 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 17, Flagship Pre-Release Build 17
+## Waiting for a test: the next build (changes made, not built yet)
 
-- No panels, shells or ribbed cylinders of the old ship on the bridge.
-- After going back to the Super Destroyer, the armory's weapons stay on their racks.
-- Floors and walls can be seen, without glare.
-- The Flagship's own hull shows outside the windows, clear of the rooms. Its turrets are not on it.
+- SHIP TYPE shows only on the DESTROYER tab of Ship Management, not on the other three.
+- After going back to the Super Destroyer, the armory's weapons are on their racks. The loose guns' actors are now off while their racks are away. If they still fall, the log's `armory:` lines say what moved.
+- The bridge is light enough between the lamps (16 more lamps, 7 m up), without glare under them.
+
+## 2027-01-01, Shipyard Build 17, Flagship Build 17
+
+Seen in the game: switching both ways, the war table, the ring, and the Flagship's hull outside the windows; no leftovers of the old ship noticed (not every room walked). Wrong: armory weapons still fall after going back; SHIP TYPE shows on the other tabs too; bridge very dark away from the lamps; the hull outside sits badly and the underside needs rework so the scale is right.
 
 ## 2027-01-01, Shipyard Build 16, Flagship Build 16
 

@@ -19,9 +19,12 @@ solids = json.loads((src / "solids.json").read_text())
 (out / "solids.json").write_text(json.dumps([{k: s[k] for k in ("center", "half", "yaw", "pitch")} for r, v in solids.items() if r != "standins" for s in v]))
 by_room = {}
 for l in json.loads((src / "lamps.json").read_text()): by_room.setdefault(l["room"], []).append(l)
+# The bridge's own lamps hang 13 m up and left its floor dark in the game (Build 17): a second, lower layer lights it.
+fill = [{"at": [x, y, 7.0]} for y in (4.0, 13.0, 22.0, 31.0) for x in (-15.0, -5.0, 5.0, 15.0)]
 lamps = []   # the framework takes 256 at most: an equal share for each room, spread evenly
 for v in by_room.values():
-    v.sort(key=lambda l: (l["at"][1], l["at"][0])); n = min(256 // len(by_room), len(v)); lamps += [v[i * len(v) // n] for i in range(n)]
+    v.sort(key=lambda l: (l["at"][1], l["at"][0])); n = min((256 - len(fill)) // len(by_room), len(v)); lamps += [v[i * len(v) // n] for i in range(n)]
+lamps += fill
 (out / "lamps.json").write_text(json.dumps([l["at"] for l in lamps]))
 rng = np.random.default_rng(3); N = 512
 low = np.asarray(Image.fromarray((rng.random((16, 16)) * 255).astype("uint8")).resize((N, N), Image.BICUBIC), float) / 255 - .5

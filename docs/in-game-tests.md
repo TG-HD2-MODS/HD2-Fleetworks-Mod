@@ -1,10 +1,12 @@
 # Tests to do in the game
 
-## Waiting for a test: the next build (changes made, not built yet)
+## Waiting for a test: Shipyard Pre-Release Build 19, Flagship Pre-Release Build 19
 
-- SHIP TYPE shows only on the DESTROYER tab of Ship Management, not on the other three.
-- After going back to the Super Destroyer, the armory's weapons are on their racks. The loose guns' actors are now off while their racks are away. If they still fall, the log's `armory:` lines say what moved.
-- The bridge is light enough between the lamps (16 more lamps, 7 m up), without glare under them.
+- After going back to the Super Destroyer, the armory's guns are on their racks. What hangs on the armory's wall is now only hidden, never moved.
+
+## 2027-01-01, Shipyard Build 18, Flagship Build 18
+
+Seen in the game: SHIP TYPE on the Destroyer tab only; the bridge's light is good. Wrong: armory guns still fall after going back. The log's `armory:` lines showed why: guns whose names were not known were still moved with the old ship, and dropped 0.6 to 1.1 m.
 
 ## 2027-01-01, Shipyard Build 17, Flagship Build 17
 

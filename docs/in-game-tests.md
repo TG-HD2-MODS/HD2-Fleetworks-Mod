@@ -1,13 +1,16 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 26, Flagship Pre-Release Build 23
+## Waiting for a test: Shipyard Pre-Release Build 27, Flagship Pre-Release Build 23
 
 - The rooms can be seen in. F4, Options, ROOM LIGHT changes at once: off, low, normal (the setting it starts with), bright. Which looks right?
 - Two Eagles hang from the rail and two Buzzards stand on their legs.
 - One pod launch. The camera is not fixed yet: the log's `watch:` lines say which cameras it uses and where they are.
 - An FTL jump and the launch's outside shot still show the Super Destroyer.
+- Coming back from a mission, the screen stays black until you stand on the Flagship.
 
 ## 2027-01-02, Shipyard Build 25, Flagship Build 22
+
+Second flight: all three strikes fire; the Broadside landed wider than it should have; back from a mission the player stood about 4 s on the Super Destroyer.
 
 Right: the hellpods are there and a launch from one goes through to the mission. Wrong: "light is still bad" (the log shows all 236 lamps up, the rooms near black all the same); the launch "looked really weird", seen from where the old ship's windows are.
 

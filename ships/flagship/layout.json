@@ -327,55 +327,11 @@
    "length": 29,
    "height": 20
   },
-  "eagle_1": {
-   "at": [
-    -23,
-    -182,
-    12.9
-   ],
-   "heading": 180,
-   "width": 29,
-   "length": 29,
-   "height": 20
-  },
-  "buzzard": {
-   "at": [
-    -23,
-    -239,
-    -2.88
-   ],
-   "heading": 180,
-   "width": 29,
-   "length": 29,
-   "height": 20
-  },
   "spare": {
    "at": [
     23,
     -239,
     -4
-   ],
-   "heading": 180,
-   "width": 29,
-   "length": 29,
-   "height": 20
-  },
-  "eagle_2": {
-   "at": [
-    -58,
-    -182,
-    12.9
-   ],
-   "heading": 180,
-   "width": 29,
-   "length": 29,
-   "height": 20
-  },
-  "buzzard_2": {
-   "at": [
-    -58,
-    -239,
-    -2.88
    ],
    "heading": 180,
    "width": 29,
@@ -403,6 +359,138 @@
    "width": 29,
    "length": 29,
    "height": 20
+  },
+  "buzzard": {
+   "at": [
+    -23,
+    -239,
+    -2.88
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "buzzard_2": {
+   "at": [
+    -58,
+    -239,
+    -2.88
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "buzzard_3": {
+   "at": [
+    -23,
+    -181,
+    -2.88
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "buzzard_4": {
+   "at": [
+    -58,
+    -181,
+    -2.88
+   ],
+   "heading": 180,
+   "width": 29,
+   "length": 29,
+   "height": 20
+  },
+  "eagle_1": {
+   "at": [
+    -14,
+    -161,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_2": {
+   "at": [
+    -31.5,
+    -161,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_3": {
+   "at": [
+    -49,
+    -161,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_4": {
+   "at": [
+    -66.5,
+    -161,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_5": {
+   "at": [
+    -14,
+    -209,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_6": {
+   "at": [
+    -31.5,
+    -209,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_7": {
+   "at": [
+    -49,
+    -209,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
+  },
+  "eagle_8": {
+   "at": [
+    -66.5,
+    -209,
+    12.9
+   ],
+   "heading": 180,
+   "width": 8,
+   "length": 14,
+   "height": 7
   }
  },
  "stand": {

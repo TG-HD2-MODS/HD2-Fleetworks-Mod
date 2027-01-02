@@ -14,14 +14,34 @@ sell forge-credits 300 fire_curtain
 prop 0xEF3A4136B21592CB 0x131FE264B7380717 - 23 -181 -4 180 1
 prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -23 -239 -2.88 180 1
 prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -58 -239 -2.88 180 1
-# The Buzzards stand on the legs of the hangar model, and the Eagles hang in the clamps of its rail.
+prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -23 -181 -2.88 180 1
+prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -58 -181 -2.88 180 1
+# The Buzzards stand on the legs of the hangar model, and the Eagles hang in the clamps of its two rails.
 # Each Eagle: with its wings folded, or else as it flies, or else out of the Eagle Airstrike's package. The first that is there stays.
-prop 0xDEC89A1588C9D726 - - -23 -182 12.9 180 1
-prop 0x4E401CC877093220 - - -23 -182 12.9 180 1
-prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -23 -182 12.9 180 1
-prop 0xDEC89A1588C9D726 - - -58 -182 12.9 180 1
-prop 0x4E401CC877093220 - - -58 -182 12.9 180 1
-prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -58 -182 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -14 -161 12.9 180 1
+prop 0x4E401CC877093220 - - -14 -161 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -14 -161 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -31.5 -161 12.9 180 1
+prop 0x4E401CC877093220 - - -31.5 -161 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -31.5 -161 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -49 -161 12.9 180 1
+prop 0x4E401CC877093220 - - -49 -161 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -49 -161 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -66.5 -161 12.9 180 1
+prop 0x4E401CC877093220 - - -66.5 -161 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -66.5 -161 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -14 -209 12.9 180 1
+prop 0x4E401CC877093220 - - -14 -209 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -14 -209 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -31.5 -209 12.9 180 1
+prop 0x4E401CC877093220 - - -31.5 -209 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -31.5 -209 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -49 -209 12.9 180 1
+prop 0x4E401CC877093220 - - -49 -209 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -49 -209 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -66.5 -209 12.9 180 1
+prop 0x4E401CC877093220 - - -66.5 -209 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -66.5 -209 12.9 180 1
 
 # blast: explosion copied, damage copied, damage x, full damage radius, outer radius, shockwave radius
 # barrage: salvos, shells in each, seconds between shells, seconds between salvos
@@ -68,8 +88,12 @@ outside tg/flagship/aboard_bow_gun 0 1137.5 423.6
 # The bridge is 14 m high and the game's lamp did not reach its floor: seen dark in the game, 2027-01-01.
 # Outside the block below, which "ship.py art" writes anew.
 lamplight 26 6
-# A test of the game's own lamp strength in one room: lamps inside this box (x0 y0 x1 y1) take the strength ROOM LIGHT says.
-lamptest -12 -90 12 0
+# The game's own lamp strength, box by box (x0 y0 x1 y1, then the colour): the first box that has a lamp counts.
+# On the bridge the light comes in through the front windows: a cool bright row along them, dim lamps further back.
+shine -20 28 20 36 450 520 650
+shine -20 0 20 28 80 80 80
+shine -80 -285 80 -150 600 600 600
+shine -600 -600 600 600 200 200 200
 
 # >>> rooms (written by ship.py)
 look tg/flagship/armory
@@ -100,20 +124,6 @@ glow tg/flagship/glow_hellpod_bay
 glow tg/flagship/glow_trophy_hall
 glow tg/flagship/glow_war_council
 glow tg/flagship/glow_workshop
-fill tg/flagship/fill_armory
-fill tg/flagship/fill_barracks
-fill tg/flagship/fill_bridge
-fill tg/flagship/fill_briefing
-fill tg/flagship/fill_broadcast
-fill tg/flagship/fill_concourse
-fill tg/flagship/fill_cryo_bay
-fill tg/flagship/fill_engineering
-fill tg/flagship/fill_firing_range
-fill tg/flagship/fill_hangar
-fill tg/flagship/fill_hellpod_bay
-fill tg/flagship/fill_trophy_hall
-fill tg/flagship/fill_war_council
-fill tg/flagship/fill_workshop
 solid 0 18 -0.5 21 19 0.5
 solid 0 18 14.5 21 19 0.5
 solid -20.5 0.4 7 0.5 0.4 7
@@ -937,24 +947,46 @@ lamp -15 31 7
 lamp -5 31 7
 lamp 5 31 7
 lamp 15 31 7
-lamp -23 -188 17 14 10
-lamp -23 -176 17 14 10
-lamp -58 -188 17 14 10
-lamp -58 -176 17 14 10
-lamp -6 -83.571 7 27.343 14.457
-lamp -6 -70.714 7 27.343 14.457
-lamp -6 -57.857 7 27.343 14.457
-lamp -6 -45 7 27.343 14.457
-lamp -6 -32.143 7 27.343 14.457
-lamp -6 -19.286 7 27.343 14.457
-lamp -6 -6.429 7 27.343 14.457
-lamp 6 -83.571 7 27.343 14.457
-lamp 6 -70.714 7 27.343 14.457
-lamp 6 -57.857 7 27.343 14.457
-lamp 6 -45 7 27.343 14.457
-lamp 6 -32.143 7 27.343 14.457
-lamp 6 -19.286 7 27.343 14.457
-lamp 6 -6.429 7 27.343 14.457
+lamp -14 -215 17 14 10
+lamp -14 -203 17 14 10
+lamp -14 -167 17 14 10
+lamp -14 -155 17 14 10
+lamp -31.5 -215 17 14 10
+lamp -31.5 -203 17 14 10
+lamp -31.5 -167 17 14 10
+lamp -31.5 -155 17 14 10
+lamp -49 -215 17 14 10
+lamp -49 -203 17 14 10
+lamp -49 -167 17 14 10
+lamp -49 -155 17 14 10
+lamp -66.5 -215 17 14 10
+lamp -66.5 -203 17 14 10
+lamp -66.5 -167 17 14 10
+lamp -66.5 -155 17 14 10
+lamp -15 34.5 4 34 1
+lamp -15 34.5 10 34 1
+lamp -9 34.5 4 34 1
+lamp -9 34.5 10 34 1
+lamp -3 34.5 4 34 1
+lamp -3 34.5 10 34 1
+lamp 3 34.5 4 34 1
+lamp 3 34.5 10 34 1
+lamp 9 34.5 4 34 1
+lamp 9 34.5 10 34 1
+lamp 15 34.5 4 34 1
+lamp 15 34.5 10 34 1
+lamp -6 -82.5 7 29.7 16.26
+lamp -6 -67.5 7 29.7 16.26
+lamp -6 -52.5 7 29.7 16.26
+lamp -6 -37.5 7 29.7 16.26
+lamp -6 -22.5 7 29.7 16.26
+lamp -6 -7.5 7 29.7 16.26
+lamp 6 -82.5 7 29.7 16.26
+lamp 6 -67.5 7 29.7 16.26
+lamp 6 -52.5 7 29.7 16.26
+lamp 6 -37.5 7 29.7 16.26
+lamp 6 -22.5 7 29.7 16.26
+lamp 6 -7.5 7 29.7 16.26
 lamp -40.667 -34.667 7 23.467 12.112
 lamp -40.667 -24 7 23.467 12.112
 lamp -40.667 -13.333 7 23.467 12.112
@@ -991,121 +1023,100 @@ lamp 30 -57.333 7 23.467 12.112
 lamp 40.667 -78.667 7 23.467 12.112
 lamp 40.667 -68 7 23.467 12.112
 lamp 40.667 -57.333 7 23.467 12.112
-lamp -21 -139.25 4 30.25 17.249
-lamp -21 -125.75 4 30.25 17.249
-lamp -21 -112.25 4 30.25 17.249
-lamp -21 -98.75 4 30.25 17.249
-lamp -7 -139.25 4 30.25 17.249
-lamp -7 -125.75 4 30.25 17.249
-lamp -7 -112.25 4 30.25 17.249
-lamp -7 -98.75 4 30.25 17.249
-lamp 7 -139.25 4 30.25 17.249
-lamp 7 -125.75 4 30.25 17.249
-lamp 7 -112.25 4 30.25 17.249
-lamp 7 -98.75 4 30.25 17.249
-lamp 21 -139.25 4 30.25 17.249
-lamp 21 -125.75 4 30.25 17.249
-lamp 21 -112.25 4 30.25 17.249
-lamp 21 -98.75 4 30.25 17.249
-lamp -71.111 -275.357 6 40 27.805
-lamp -71.111 -256.071 6 40 27.805
-lamp -71.111 -236.786 6 40 27.805
-lamp -71.111 -217.5 6 40 27.805
-lamp -71.111 -198.214 6 40 27.805
-lamp -71.111 -178.929 6 40 27.805
-lamp -71.111 -159.643 6 40 27.805
-lamp -53.333 -275.357 6 40 27.805
-lamp -53.333 -256.071 6 40 27.805
-lamp -53.333 -236.786 6 40 27.805
-lamp -53.333 -217.5 6 40 27.805
-lamp -53.333 -198.214 6 40 27.805
-lamp -53.333 -178.929 6 40 27.805
-lamp -53.333 -159.643 6 40 27.805
-lamp -35.556 -275.357 6 40 27.805
-lamp -35.556 -256.071 6 40 27.805
-lamp -35.556 -236.786 6 40 27.805
-lamp -35.556 -217.5 6 40 27.805
-lamp -35.556 -198.214 6 40 27.805
-lamp -35.556 -178.929 6 40 27.805
-lamp -35.556 -159.643 6 40 27.805
-lamp -17.778 -275.357 6 40 27.805
-lamp -17.778 -256.071 6 40 27.805
-lamp -17.778 -236.786 6 40 27.805
-lamp -17.778 -217.5 6 40 27.805
-lamp -17.778 -198.214 6 40 27.805
-lamp -17.778 -178.929 6 40 27.805
-lamp -17.778 -159.643 6 40 27.805
-lamp 0 -275.357 6 40 27.805
-lamp 0 -256.071 6 40 27.805
-lamp 0 -236.786 6 40 27.805
-lamp 0 -217.5 6 40 27.805
-lamp 0 -198.214 6 40 27.805
-lamp 0 -178.929 6 40 27.805
-lamp 0 -159.643 6 40 27.805
-lamp 17.778 -275.357 6 40 27.805
-lamp 17.778 -256.071 6 40 27.805
-lamp 17.778 -236.786 6 40 27.805
-lamp 17.778 -217.5 6 40 27.805
-lamp 17.778 -198.214 6 40 27.805
-lamp 17.778 -178.929 6 40 27.805
-lamp 17.778 -159.643 6 40 27.805
-lamp 35.556 -275.357 6 40 27.805
-lamp 35.556 -256.071 6 40 27.805
-lamp 35.556 -236.786 6 40 27.805
-lamp 35.556 -217.5 6 40 27.805
-lamp 35.556 -198.214 6 40 27.805
-lamp 35.556 -178.929 6 40 27.805
-lamp 35.556 -159.643 6 40 27.805
-lamp 53.333 -275.357 6 40 27.805
-lamp 53.333 -256.071 6 40 27.805
-lamp 53.333 -236.786 6 40 27.805
-lamp 53.333 -217.5 6 40 27.805
-lamp 53.333 -198.214 6 40 27.805
-lamp 53.333 -178.929 6 40 27.805
-lamp 53.333 -159.643 6 40 27.805
-lamp 71.111 -275.357 6 40 27.805
-lamp 71.111 -256.071 6 40 27.805
-lamp 71.111 -236.786 6 40 27.805
-lamp 71.111 -217.5 6 40 27.805
-lamp 71.111 -198.214 6 40 27.805
-lamp 71.111 -178.929 6 40 27.805
-lamp 71.111 -159.643 6 40 27.805
-lamp -55.333 1 7 25.667 12.64
-lamp -55.333 11 7 25.667 12.64
-lamp -55.333 21 7 25.667 12.64
-lamp -55.333 31 7 25.667 12.64
-lamp -42 1 7 25.667 12.64
-lamp -42 11 7 25.667 12.64
-lamp -42 21 7 25.667 12.64
-lamp -42 31 7 25.667 12.64
-lamp -28.667 1 7 25.667 12.64
-lamp -28.667 11 7 25.667 12.64
-lamp -28.667 21 7 25.667 12.64
-lamp -28.667 31 7 25.667 12.64
-lamp 28.667 1 7 25.667 12.64
-lamp 28.667 11 7 25.667 12.64
-lamp 28.667 21 7 25.667 12.64
-lamp 28.667 31 7 25.667 12.64
-lamp 42 1 7 25.667 12.64
-lamp 42 11 7 25.667 12.64
-lamp 42 21 7 25.667 12.64
-lamp 42 31 7 25.667 12.64
-lamp 55.333 1 7 25.667 12.64
-lamp 55.333 11 7 25.667 12.64
-lamp 55.333 21 7 25.667 12.64
-lamp 55.333 31 7 25.667 12.64
-lamp -90 -34.667 7 24.933 12.517
-lamp -90 -24 7 24.933 12.517
-lamp -90 -13.333 7 24.933 12.517
-lamp -78 -34.667 7 24.933 12.517
-lamp -78 -24 7 24.933 12.517
-lamp -78 -13.333 7 24.933 12.517
-lamp -66 -34.667 7 24.933 12.517
-lamp -66 -24 7 24.933 12.517
-lamp -66 -13.333 7 24.933 12.517
-lamp -54 -34.667 7 24.933 12.517
-lamp -54 -24 7 24.933 12.517
-lamp -54 -13.333 7 24.933 12.517
+lamp -21 -137 4 35.2 21.019
+lamp -21 -119 4 35.2 21.019
+lamp -21 -101 4 35.2 21.019
+lamp -7 -137 4 35.2 21.019
+lamp -7 -119 4 35.2 21.019
+lamp -7 -101 4 35.2 21.019
+lamp 7 -137 4 35.2 21.019
+lamp 7 -119 4 35.2 21.019
+lamp 7 -101 4 35.2 21.019
+lamp 21 -137 4 35.2 21.019
+lamp 21 -119 4 35.2 21.019
+lamp 21 -101 4 35.2 21.019
+lamp -70 -275.357 6 40 31.207
+lamp -70 -256.071 6 40 31.207
+lamp -70 -236.786 6 40 31.207
+lamp -70 -217.5 6 40 31.207
+lamp -70 -198.214 6 40 31.207
+lamp -70 -178.929 6 40 31.207
+lamp -70 -159.643 6 40 31.207
+lamp -50 -275.357 6 40 31.207
+lamp -50 -256.071 6 40 31.207
+lamp -50 -236.786 6 40 31.207
+lamp -50 -217.5 6 40 31.207
+lamp -50 -198.214 6 40 31.207
+lamp -50 -178.929 6 40 31.207
+lamp -50 -159.643 6 40 31.207
+lamp -30 -275.357 6 40 31.207
+lamp -30 -256.071 6 40 31.207
+lamp -30 -236.786 6 40 31.207
+lamp -30 -217.5 6 40 31.207
+lamp -30 -198.214 6 40 31.207
+lamp -30 -178.929 6 40 31.207
+lamp -30 -159.643 6 40 31.207
+lamp -10 -275.357 6 40 31.207
+lamp -10 -256.071 6 40 31.207
+lamp -10 -236.786 6 40 31.207
+lamp -10 -217.5 6 40 31.207
+lamp -10 -198.214 6 40 31.207
+lamp -10 -178.929 6 40 31.207
+lamp -10 -159.643 6 40 31.207
+lamp 10 -275.357 6 40 31.207
+lamp 10 -256.071 6 40 31.207
+lamp 10 -236.786 6 40 31.207
+lamp 10 -217.5 6 40 31.207
+lamp 10 -198.214 6 40 31.207
+lamp 10 -178.929 6 40 31.207
+lamp 10 -159.643 6 40 31.207
+lamp 30 -275.357 6 40 31.207
+lamp 30 -256.071 6 40 31.207
+lamp 30 -236.786 6 40 31.207
+lamp 30 -217.5 6 40 31.207
+lamp 30 -198.214 6 40 31.207
+lamp 30 -178.929 6 40 31.207
+lamp 30 -159.643 6 40 31.207
+lamp 50 -275.357 6 40 31.207
+lamp 50 -256.071 6 40 31.207
+lamp 50 -236.786 6 40 31.207
+lamp 50 -217.5 6 40 31.207
+lamp 50 -198.214 6 40 31.207
+lamp 50 -178.929 6 40 31.207
+lamp 50 -159.643 6 40 31.207
+lamp 70 -275.357 6 40 31.207
+lamp 70 -256.071 6 40 31.207
+lamp 70 -236.786 6 40 31.207
+lamp 70 -217.5 6 40 31.207
+lamp 70 -198.214 6 40 31.207
+lamp 70 -178.929 6 40 31.207
+lamp 70 -159.643 6 40 31.207
+lamp -55.333 2.667 7 29.333 15.605
+lamp -55.333 16 7 29.333 15.605
+lamp -55.333 29.333 7 29.333 15.605
+lamp -42 2.667 7 29.333 15.605
+lamp -42 16 7 29.333 15.605
+lamp -42 29.333 7 29.333 15.605
+lamp -28.667 2.667 7 29.333 15.605
+lamp -28.667 16 7 29.333 15.605
+lamp -28.667 29.333 7 29.333 15.605
+lamp 28.667 2.667 7 29.333 15.605
+lamp 28.667 16 7 29.333 15.605
+lamp 28.667 29.333 7 29.333 15.605
+lamp 42 2.667 7 29.333 15.605
+lamp 42 16 7 29.333 15.605
+lamp 42 29.333 7 29.333 15.605
+lamp 55.333 2.667 7 29.333 15.605
+lamp 55.333 16 7 29.333 15.605
+lamp 55.333 29.333 7 29.333 15.605
+lamp -90 -32 7 30.8 16.55
+lamp -90 -16 7 30.8 16.55
+lamp -78 -32 7 30.8 16.55
+lamp -78 -16 7 30.8 16.55
+lamp -66 -32 7 30.8 16.55
+lamp -66 -16 7 30.8 16.55
+lamp -54 -32 7 30.8 16.55
+lamp -54 -16 7 30.8 16.55
 lamp -86.5 -76 7 29.7 15.593
 lamp -86.5 -60 7 29.7 15.593
 lamp -75.5 -76 7 29.7 15.593

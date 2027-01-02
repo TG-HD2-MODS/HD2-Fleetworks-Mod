@@ -1,13 +1,13 @@
 # Flagship
 
-Pre-Release Build 24
+Pre-Release Build 25
 
-The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 29 or newer). HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
+The first ship of Fleetworks, for the Shipyard mod, which it **requires** (Pre-Release Build 30 or newer). HellForge lists the mod as Fleetworks. For HellForge 0.6.0-nightly.20261221.
 
 - Fourteen finished rooms, with lit screens, holograms and glass: bridge, briefing room, war council, concourse, armory, firing range, workshop, engineering, barracks, cryo bay, broadcast room, trophy hall, hellpod bay and a hangar for the whole air wing. The armory, the war table, the loadout and Ship Management work; the other rooms are places to walk through for now.
 - Places for eight hellpods. The game itself takes four players; more needs a mod that raises that number.
-- The Pelican in the hangar, two Eagle Ones hanging from a rail, and two Buzzards on their legs when the Buzzard Port mod is installed.
-- Every room has an even light of its own that needs no lamps. ROOM LIGHT in the Shipyard menu (F4, Options) sets it: off, low, normal or bright.
+- The Pelican in the hangar, eight Eagle Ones hanging from two rails, and four Buzzards on their legs when the Buzzard Port mod is installed.
+- Every room is lit by lamps as strong as the game's own: brighter in the hangar, and on the bridge from the front windows.
 - Three orbital strikes of its own: Flagship Broadside, Siege Shell and Fire Curtain.
 
 ## Buying it

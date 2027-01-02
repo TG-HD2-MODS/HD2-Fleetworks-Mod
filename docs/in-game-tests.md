@@ -1,11 +1,15 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 29, Flagship Pre-Release Build 24
+## Waiting for a test: Shipyard Pre-Release Build 30, Flagship Pre-Release Build 25
 
-- Light test, in the long hall outside the bridge only: F4, Options, ROOM LIGHT changes at once: as before, low, medium (the setting it starts with), high. Which looks right, and does it light the Helldiver too?
-- The frame rate there.
-- One pod launch: the log's `watch:` lines say where the view goes.
-- The cursor staying on screen after the ship menu: the log's `pointer:` lines.
+- Light: medium in every room, bright in the hangar, and on the bridge from the front windows. Any room too dark, too bright, or light coming through a wall?
+- The frame rate, in the hangar most of all.
+- Eight Eagles hang from two rails, four Buzzards stand on their legs.
+- The cursor staying on screen after the ship menu, and the pod launch view: still open.
+
+## 2027-01-02, Shipyard Build 29, Flagship Build 24
+
+The lamp strength test in the long hall works: "I like medium lighting", wanted in every room but the bridge and hangar, the hangar brighter, the bridge lit from its front windows.
 
 ## 2027-01-02, Shipyard Build 28, Flagship Build 23
 

@@ -18,7 +18,9 @@ MOST = 256                # the lamps Shipyard takes
 HEIGHT = {"hangar": 10.0, "hellpod_bay": 8.0}   # over the floor; the others 7, or what the room lets
 LEAST_LAMPS = 8
 # one fore and one aft of each hanging Eagle, about 2 m above it (reach, strength)
-EAGLES = [[x, y, 17.0, 14.0, 10.0] for x in (-23.0, -58.0) for y in (-188.0, -176.0)]
+EAGLES = [[x, y, 17.0, 14.0, 10.0] for x in (-14.0, -31.5, -49.0, -66.5) for y in (-215.0, -203.0, -167.0, -155.0)]
+# daylight through the bridge's front windows: a row just inside them, low and high
+WINDOWS = [[x, 34.5, z, 34.0, 1.0] for x in (-15.0, -9.0, -3.0, 3.0, 9.0, 15.0) for z in (4.0, 10.0)]
 
 
 def floor_points(r):
@@ -74,14 +76,14 @@ def main():
             v = [float(x) for x in w[1:]] + [0.0]
             solids.append(v[:7])
     room_of = lambda p: next((n for n, r in rooms.items() if r["x0"] <= p[0] <= r["x1"] and r["y0"] <= p[1] <= r["y1"]), None)
-    keep = [l for l in old if room_of(l) in (None, "bridge")]
+    keep = [l for l in old if room_of(l) in (None, "bridge") and l[:3] not in [w[:3] for w in WINDOWS]]
     target = light(keep, floor_points(rooms["bridge"])).mean()
     new = old
     if "--report" not in sys.argv:
         others = {n: r for n, r in rooms.items() if n != "bridge"}
         area = {n: (r["x1"] - r["x0"]) * (r["y1"] - r["y0"]) for n, r in others.items()}
-        left = MOST - len(keep) - len(EAGLES) - LEAST_LAMPS * len(others)
-        new = list(keep) + EAGLES
+        left = MOST - len(keep) - len(EAGLES) - len(WINDOWS) - LEAST_LAMPS * len(others)
+        new = list(keep) + EAGLES + WINDOWS
         for n, r in others.items():
             count = LEAST_LAMPS + int(left * area[n] / sum(area.values()))
             z = r["floor"] + min(HEIGHT.get(n, 7.0), r["height"] - 2.0)

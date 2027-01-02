@@ -142,3 +142,11 @@ While aboard, put the hull at its own size, so that its command deck's front gla
 - Only the game can tell: how far it draws (the bow is about 2.8 km ahead of the bridge), the frame rate, and whether a unit this size blocks walking with its default body. Build 17's 226 m copy already tries the last one.
 
 Idea from TG, also on hold: the Flagship is to feel far bigger than the Super Destroyer, so all rooms should fit in the structure hanging under the hull. The model and the interior may be changed for it: drop the inside gun decks and put the hangar at the back of that structure, or move the bridge closer to the hull and add a second level for the hangar and more.
+
+### The Flagship in the jump and launch scenes (researched 2027-01-02, nothing tried)
+
+- The game has a third destroyer of its own for cutscenes: `content/cutscenes/cutscene_destroyer/cutscene_destroyer` (filediver export: 190 nodes, 120 by 53 by 283, with gun levels, ten thrusters, hellpod doors and latches as joints). It is the likely model of the jump scene. `se_destroyer_spacebattle` (hellpod_player and hellpod_stratagem points) is the likely model of the pod launch. Neither is confirmed in game.
+- Way to try: a copy of our hull for each, with every joint of the game's unit under the same name and rest pose (two of the cutscene unit's joints are known only by hash; a node name with that hash can be found by search, as for the hub hull), and for the cutscene unit HellForge's `animationsFrom`, which gives it the game's own animations. While the Flagship is flown, Shipyard looks the game's unit up as ours (`SetResourceOverride`), set on boarding and cleared on leaving the ship.
+- Open: whether the scene spawns its unit anew each time (the override only acts then), and whether the ship's package is still loaded when it does. A jump started from aboard is the case most likely to work, so try it first.
+- Work: the two models belong to the Modeling thread; the `ship.txt` line and the override are Shipyard's. Follow the refit, so the copies are made from the final hull.
+

@@ -89,6 +89,18 @@ outside tg/flagship/aboard_bow_gun 0 1137.5 423.6
 scene se_destroyer_spacebattle tg/flagship/scene_launch
 # The same for the jump and for the shot of the pods leaving: the game's animated ship. Made by art/flagship/source/scene_jump.py.
 scene cutscene_destroyer tg/flagship/scene_jump
+# The game's engine flames in those shots hang on joints placed for its own shorter ship. If they are seen floating behind
+# ours, take the "# " off these lines to hold them at our engine nozzles (needs Shipyard with `flame` lines, not in Build 35).
+# flame thruster_01 22.3 19.6 13.4
+# flame thruster_02 7.0 14.4 13.4
+# flame thruster_03 13.9 19.7 13.4
+# flame thruster_04 7.0 26.0 13.4
+# flame thruster_05 0 21.0 13.4
+# flame thruster_06 -7.0 26.0 13.4
+# flame thruster_07 0 21.0 13.4
+# flame thruster_08 -13.9 19.7 13.4
+# flame thruster_09 -22.3 19.6 13.4
+# flame thruster_10 -7.0 14.4 13.4
 # Thin linings behind the joints between the rooms. Made by art/flagship/source/gapfill.py.
 look tg/flagship/gapfill
 

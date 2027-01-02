@@ -85,6 +85,9 @@ outside tg/flagship/aboard_guns 0 1137.5 423.6
 outside tg/flagship/aboard_systems 0 1137.5 423.6
 outside tg/flagship/aboard_bow_gun 0 1137.5 423.6
 
+# The Flagship itself in the pod launch scene, in place of the game's ship. Made by art/flagship/source/scene_hulls.py.
+scene se_destroyer_spacebattle tg/flagship/scene_launch
+
 # The bridge is 14 m high and the game's lamp did not reach its floor: seen dark in the game, 2027-01-01.
 # Outside the block below, which "ship.py art" writes anew.
 lamplight 26 6

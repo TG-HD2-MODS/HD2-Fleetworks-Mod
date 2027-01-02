@@ -131,7 +131,7 @@ The SHIP TYPE button's new place (clear of CHANGE SHIP NAME) is on Shipyard's ma
 - The stand-in box cannot be made with a HellForge data spec: a new resource may not take a game resource's name (`ModDataBuilder.cs`). It needs an edit of the game's unit or textures, or a patch file built from the game's bytes, made on the PC. Left until the walls test shows that replacing works.
 - Smallest test, after the walls test: a bright box in place of the hull before the ship loads, a log of which models appear; look out of a window, jump, drop.
 
-### The hull at full size round the rooms (planned 2027-01-02, for the build after TG's test of 17)
+### The hull at full size round the rooms (ON HOLD since 2027-01-02, TG: wait for the word)
 
 While aboard, put the hull at its own size, so that its command deck's front glass is at the bridge's windows. The whole interior then lies inside the command deck hung under the stern (its slab is about 82 m thick, 216 to 412 wide and 540 long; the rooms span about 98 by 310 m and under 35 m high). This replaces the 226 m copy inside the ship.
 
@@ -140,3 +140,5 @@ While aboard, put the hull at its own size, so that its command deck's front gla
 - Shadows: give it a tiny shadow caster, or the hull may shade the rooms inside it.
 - Outside scenes: no conflict. The jump and the pod launch draw the game's own `se_destroyer_spacebattle`, not the unit Shipyard puts up, so the 226 m copy does not show there either. Showing the Flagship in those scenes is still unsolved.
 - Only the game can tell: how far it draws (the bow is about 2.8 km ahead of the bridge), the frame rate, and whether a unit this size blocks walking with its default body. Build 17's 226 m copy already tries the last one.
+
+Idea from TG, also on hold: the Flagship is to feel far bigger than the Super Destroyer, so all rooms should fit in the structure hanging under the hull. The model and the interior may be changed for it: drop the inside gun decks and put the hangar at the back of that structure, or move the bridge closer to the hull and add a second level for the hangar and more.

@@ -1,11 +1,15 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 16, Flagship Pre-Release Build 16
+## Waiting for a test: Shipyard Pre-Release Build 17, Flagship Pre-Release Build 17
 
-- The bridge and concourse are lit well enough to see the floor, without glare.
-- No dark cylinders or arms left under the bridge ceiling.
-- The ring slopes smoothly down into the galactic map, with no step or gap.
+- No panels, shells or ribbed cylinders of the old ship on the bridge.
 - After going back to the Super Destroyer, the armory's weapons stay on their racks.
+- Floors and walls can be seen, without glare.
+- The Flagship's own hull shows outside the windows, clear of the rooms. Its turrets are not on it.
+
+## 2027-01-01, Shipyard Build 16, Flagship Build 16
+
+Seen in the game: switching both ways, walking, the war table, an FTL jump from aboard, the ring sloping into the map. Wrong: the old ship's window shutters, ceiling shell and cylinders still on the bridge; armory weapons fell off their racks after going back; rooms still too dark.
 
 ## 2027-01-01, Shipyard Build 15, Flagship Build 15
 

@@ -53,6 +53,8 @@ table 1.8 1.16
 # Work branch: in the Super Destroyer's place, the bridge table on the game's own (0 15.5, floor 19.6).
 replace
 origin 0 0.5 19.6
+# Seen from outside: a small copy of the finished hull, 226 m long like the game's, in its place. Made by art/flagship/source/hull_standin.py.
+outside tg/flagship/hull_standin
 
 # >>> rooms (written by ship.py)
 look tg/flagship/armory
@@ -1040,7 +1042,7 @@ hellpod 11 -128 -4
 hellpod -11 -137 -4
 hellpod 11 -137 -4
 # The bridge is 14 m high and the game's lamp did not reach its floor: seen dark in the game, 2027-01-01.
-lamplight 22 2.5
+lamplight 26 6
 lamp 0 0 5.9
 lamp -21 2.8 4.3
 lamp -13.333 3 13.25

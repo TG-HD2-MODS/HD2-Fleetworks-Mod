@@ -2,7 +2,7 @@
   "format": 1,
   "id": "tg.flagship",
   "name": "Fleetworks",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "description": "Ships for the Shipyard mod. The first is the Flagship: a far bigger ship to walk around in, places for eight hellpods, a hangar with aircraft, and three heavy orbital strikes.",
   "gameplay": true
 }

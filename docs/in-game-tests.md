@@ -1,13 +1,15 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 32, Flagship Pre-Release Build 27
+## Waiting for a test: Shipyard Pre-Release Build 33, Flagship Pre-Release Build 28
 
-- After swapping back to the Super Destroyer, walk to the rear: nothing invisible in the way.
-- No gray sheet over the launch bay stairs or the hangar door.
-- Between the side consoles on the bridge: can you walk through?
-- Light: the bridge windows softer and the rear half lit; the hangar floor and craft; the launch bay and trophy hall.
-- Boarding and pod launch: the screen goes black while the view flies to the old ship and back.
-- Last, and on its own: F4, OPTIONS, LAUNCH SHOT SHIP on, then a pod launch. The game may stop; if so, turn it off again (the setting is `launch_shot` in Shipyard's settings file).
+1. Switch to the Flagship from Ship Management and from F4: no pointer should stay once the ship is there.
+2. With F4, Options, LAUNCH SHOT SHIP on: an FTL jump and a pod launch should both show the Flagship. Watch for a crash at either.
+3. Come back from a mission and walk the concourse: no floating head or tool.
+4. Look along the walls at every doorway, most of all between the launch bay and the hangar: no slits with space behind.
+
+## 2027-01-02, Shipyard Build 32, Flagship Build 27
+
+Right: no invisible walls on the Super Destroyer after swapping back, no gray sheets, the bridge consoles can be walked between, the light is good. Wrong: the pointer stays for a moment after a ship swap; LAUNCH SHOT SHIP changed nothing (the jump and the pod launch shots both draw `cutscene_destroyer`, not `se_destroyer_spacebattle`, which spawns in the mission's world); a crew member's head and welding tool floating in the concourse after a mission; open slits between rooms.
 
 ## 2027-01-02, Shipyard Build 30, Flagship Build 25
 

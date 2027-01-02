@@ -1,10 +1,13 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 21, Flagship Pre-Release Build 20
+## Waiting for a test: Shipyard Pre-Release Build 22, Flagship Pre-Release Build 21
 
-- After going back to the Super Destroyer, the armory's guns stay on their racks (they are left non-solid).
-- The hangar is about twice as wide and longer, with nothing where the gun decks and their doors were.
-- From the bridge's windows, the floor glass and the hangar mouth, the hull is the Flagship's full-size one and does not poke into any room. Watch the frame rate.
+- After going back, all the armory's guns hang, the right panel's lowest one too.
+- The hangar's floor and parked craft are lit, and the bridge and rooms are brighter again.
+
+## 2027-01-02, Shipyard Build 21, Flagship Build 20
+
+Right: the guns hang and stay up after going back; no stray boxes; the full-size hull outside; the doubled hangar ("the hangar size was fine"); smooth (the log: 110 to 117 frames a second). Wrong: one gun gone from the right panel (it was not on the list and fell); the hangar dark beside the middle strip (the build had lost `lamplight` from ship.txt); hull plates with a stepped edge in view at the hangar's mouth.
 
 ## 2027-01-02, Shipyard Build 20, Flagship Build 19
 

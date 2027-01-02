@@ -28,6 +28,8 @@ for r, v in by_room.items():
 spare = [l for l in by_room.get("hangar", []) if l not in lamps]   # what small rooms leave of the 256 lights the hangar further
 n = min(256 - len(fill) - len(lamps), len(spare)); lamps += [spare[i * len(spare) // n] for i in range(n)]
 lamps += fill
+for l in lamps:   # the hangar's ceiling is 27 m up, farther than a lamp reaches: its lamps hang 13 m over the floor
+    if l.get("room") == "hangar": l["at"] = [l["at"][0], l["at"][1], 9.0]
 (out / "lamps.json").write_text(json.dumps([l["at"] for l in lamps]))
 rng = np.random.default_rng(3); N = 512
 low = np.asarray(Image.fromarray((rng.random((16, 16)) * 255).astype("uint8")).resize((N, N), Image.BICUBIC), float) / 255 - .5

@@ -59,7 +59,7 @@ data = SHIP / "hellforge-data.json"
 lines = [l for l in data.read_text().splitlines() if f'"{SPACE}/scene_launch"' not in l]
 last = max(i for i, l in enumerate(lines) if f'"{SPACE}/aboard_' in l)
 entry = {"model": "models/scene_launch.glb", "name": f"{SPACE}/scene_launch", "lods": [1, 0.3, 0.1],
-         "materials": {n: f"{SPACE}/m_{n}" for n in names}, "physics": "0x0C6567F9E37920E1"}
+         "materials": {n: f"{SPACE}/m_{n}" for n in names}}
 indent = lines[last][:len(lines[last]) - len(lines[last].lstrip())]
 lines[last] = lines[last].rstrip(",") + ","
 if not lines[last + 1].lstrip().startswith("]"):

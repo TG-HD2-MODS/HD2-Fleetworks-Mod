@@ -42,6 +42,7 @@ One mod that holds every ship: the Flagship now, more later. The Flagship is to 
 - ✓ The 16 rooms at finished quality, with lit screens, holograms and glass: Flagship Build 10 with Shipyard Build 7, flown at about 115 to 125 frames a second
 - ○ Give the newer rooms something to do
 - ○ Two-player test: the host's ship, moved stations, late joiners
+- ○ Later, much later (TG, 2027-01-02): better orbital strikes. TG does not like the three as they are; the Broadside landed wider than it should
 
 ### 3. The end goal: replace the Super Destroyer completely ○
 

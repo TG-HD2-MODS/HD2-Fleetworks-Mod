@@ -1,6 +1,14 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 23, Flagship Pre-Release Build 21
+## Waiting for a test: Shipyard Pre-Release Build 24, Flagship Pre-Release Build 22
+
+- Every room but the bridge is lit about like the bridge: concourse, hellpod bay and hangar above all.
+- The game's hellpods stand in the bay whatever the HELLPODS setting says. At one: the prompt, the loadout, the launch. The log's `pods:` lines tell each step.
+- An FTL jump from aboard (the scene still shows the Super Destroyer).
+
+## 2027-01-02, Shipyard Build 23, Flagship Build 21
+
+Right: the third gun hangs on the right panel again; the bridge's light is good. Wrong: "the lighting outside of the bridge was pretty bad", the hellpod bay practically black; the hellpods are only models, so no launch from the Flagship. The log's `scene:` lines: the jump spawns `cutscene_destroyer`, the pod launch `se_destroyer_spacebattle`.
 
 - From aboard, an FTL jump and a pod launch. Nothing changes on screen yet: the log's `scene:` lines say which of the game's ship models each scene spawns.
 - After going back, all the armory's guns hang, the right panel's lowest one too.

@@ -17,6 +17,8 @@ GAME = (26.0, 6.0)        # the ship's "lamplight": reach and strength of a lamp
 MOST = 256                # the lamps Shipyard takes
 HEIGHT = {"hangar": 10.0, "hellpod_bay": 8.0}   # over the floor; the others 7, or what the room lets
 LEAST_LAMPS = 8
+# one fore and one aft of each hanging Eagle, about 2 m above it (reach, strength)
+EAGLES = [[x, y, 17.0, 14.0, 10.0] for x in (-23.0, -58.0) for y in (-188.0, -176.0)]
 
 
 def floor_points(r):
@@ -78,8 +80,8 @@ def main():
     if "--report" not in sys.argv:
         others = {n: r for n, r in rooms.items() if n != "bridge"}
         area = {n: (r["x1"] - r["x0"]) * (r["y1"] - r["y0"]) for n, r in others.items()}
-        left = MOST - len(keep) - LEAST_LAMPS * len(others)
-        new = list(keep)
+        left = MOST - len(keep) - len(EAGLES) - LEAST_LAMPS * len(others)
+        new = list(keep) + EAGLES
         for n, r in others.items():
             count = LEAST_LAMPS + int(left * area[n] / sum(area.values()))
             z = r["floor"] + min(HEIGHT.get(n, 7.0), r["height"] - 2.0)

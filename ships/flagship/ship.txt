@@ -12,11 +12,16 @@ sell forge-credits 300 fire_curtain
 # In the hangar: unit, package (- when the game has it loaded aboard), the mod it comes from (- for the game), x y z, yaw, scale.
 # The Pelican.
 prop 0xEF3A4136B21592CB 0x131FE264B7380717 - 23 -181 -4 180 1
-prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -23 -239 -4 180 1
-# Eagle One: with its wings folded, or else as it flies, or else out of the Eagle Airstrike's package. The first that is there stays.
-prop 0xDEC89A1588C9D726 - - -23 -181 -4 180 1
-prop 0x4E401CC877093220 - - -23 -181 -4 180 1
-prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -23 -181 -4 180 1
+prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -23 -239 -2.88 180 1
+prop tg/buzzard_port/bomber tg/buzzard_port/assets tg.buzzard-port -58 -239 -2.88 180 1
+# The Buzzards stand on the legs of the hangar model, and the Eagles hang in the clamps of its rail.
+# Each Eagle: with its wings folded, or else as it flies, or else out of the Eagle Airstrike's package. The first that is there stays.
+prop 0xDEC89A1588C9D726 - - -23 -182 12.9 180 1
+prop 0x4E401CC877093220 - - -23 -182 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -23 -182 12.9 180 1
+prop 0xDEC89A1588C9D726 - - -58 -182 12.9 180 1
+prop 0x4E401CC877093220 - - -58 -182 12.9 180 1
+prop 0x2EA01CB1676ACA29 0x1E33CC1600FF38F3 - -58 -182 12.9 180 1
 
 # blast: explosion copied, damage copied, damage x, full damage radius, outer radius, shockwave radius
 # barrage: salvos, shells in each, seconds between shells, seconds between salvos
@@ -93,6 +98,20 @@ glow tg/flagship/glow_hellpod_bay
 glow tg/flagship/glow_trophy_hall
 glow tg/flagship/glow_war_council
 glow tg/flagship/glow_workshop
+fill tg/flagship/fill_armory
+fill tg/flagship/fill_barracks
+fill tg/flagship/fill_bridge
+fill tg/flagship/fill_briefing
+fill tg/flagship/fill_broadcast
+fill tg/flagship/fill_concourse
+fill tg/flagship/fill_cryo_bay
+fill tg/flagship/fill_engineering
+fill tg/flagship/fill_firing_range
+fill tg/flagship/fill_hangar
+fill tg/flagship/fill_hellpod_bay
+fill tg/flagship/fill_trophy_hall
+fill tg/flagship/fill_war_council
+fill tg/flagship/fill_workshop
 solid 0 18 -0.5 21 19 0.5
 solid 0 18 14.5 21 19 0.5
 solid -20.5 0.4 7 0.5 0.4 7
@@ -916,6 +935,10 @@ lamp -15 31 7
 lamp -5 31 7
 lamp 5 31 7
 lamp 15 31 7
+lamp -23 -188 17 14 10
+lamp -23 -176 17 14 10
+lamp -58 -188 17 14 10
+lamp -58 -176 17 14 10
 lamp -6 -83.571 7 27.343 14.457
 lamp -6 -70.714 7 27.343 14.457
 lamp -6 -57.857 7 27.343 14.457
@@ -1081,40 +1104,28 @@ lamp -66 -13.333 7 24.933 12.517
 lamp -54 -34.667 7 24.933 12.517
 lamp -54 -24 7 24.933 12.517
 lamp -54 -13.333 7 24.933 12.517
-lamp -86.5 -78.667 7 23.833 11.906
-lamp -86.5 -68 7 23.833 11.906
-lamp -86.5 -57.333 7 23.833 11.906
-lamp -75.5 -78.667 7 23.833 11.906
-lamp -75.5 -68 7 23.833 11.906
-lamp -75.5 -57.333 7 23.833 11.906
-lamp -64.5 -78.667 7 23.833 11.906
-lamp -64.5 -68 7 23.833 11.906
-lamp -64.5 -57.333 7 23.833 11.906
-lamp -53.5 -78.667 7 23.833 11.906
-lamp -53.5 -68 7 23.833 11.906
-lamp -53.5 -57.333 7 23.833 11.906
-lamp 53.5 -34.667 7 23.833 11.906
-lamp 53.5 -24 7 23.833 11.906
-lamp 53.5 -13.333 7 23.833 11.906
-lamp 64.5 -34.667 7 23.833 11.906
-lamp 64.5 -24 7 23.833 11.906
-lamp 64.5 -13.333 7 23.833 11.906
-lamp 75.5 -34.667 7 23.833 11.906
-lamp 75.5 -24 7 23.833 11.906
-lamp 75.5 -13.333 7 23.833 11.906
-lamp 86.5 -34.667 7 23.833 11.906
-lamp 86.5 -24 7 23.833 11.906
-lamp 86.5 -13.333 7 23.833 11.906
-lamp 53.5 -78.667 7 23.833 11.906
-lamp 53.5 -68 7 23.833 11.906
-lamp 53.5 -57.333 7 23.833 11.906
-lamp 64.5 -78.667 7 23.833 11.906
-lamp 64.5 -68 7 23.833 11.906
-lamp 64.5 -57.333 7 23.833 11.906
-lamp 75.5 -78.667 7 23.833 11.906
-lamp 75.5 -68 7 23.833 11.906
-lamp 75.5 -57.333 7 23.833 11.906
-lamp 86.5 -78.667 7 23.833 11.906
-lamp 86.5 -68 7 23.833 11.906
-lamp 86.5 -57.333 7 23.833 11.906
+lamp -86.5 -76 7 29.7 15.593
+lamp -86.5 -60 7 29.7 15.593
+lamp -75.5 -76 7 29.7 15.593
+lamp -75.5 -60 7 29.7 15.593
+lamp -64.5 -76 7 29.7 15.593
+lamp -64.5 -60 7 29.7 15.593
+lamp -53.5 -76 7 29.7 15.593
+lamp -53.5 -60 7 29.7 15.593
+lamp 53.5 -32 7 29.7 15.593
+lamp 53.5 -16 7 29.7 15.593
+lamp 64.5 -32 7 29.7 15.593
+lamp 64.5 -16 7 29.7 15.593
+lamp 75.5 -32 7 29.7 15.593
+lamp 75.5 -16 7 29.7 15.593
+lamp 86.5 -32 7 29.7 15.593
+lamp 86.5 -16 7 29.7 15.593
+lamp 53.5 -76 7 29.7 15.593
+lamp 53.5 -60 7 29.7 15.593
+lamp 64.5 -76 7 29.7 15.593
+lamp 64.5 -60 7 29.7 15.593
+lamp 75.5 -76 7 29.7 15.593
+lamp 75.5 -60 7 29.7 15.593
+lamp 86.5 -76 7 29.7 15.593
+lamp 86.5 -60 7 29.7 15.593
 # <<< rooms

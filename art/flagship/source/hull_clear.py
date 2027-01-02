@@ -10,7 +10,7 @@ no harm.
 import json, struct, sys
 from pathlib import Path
 
-AT = (0.0, 1137.5, 423.6)   # where the hull's origin lies among the rooms (hull_aboard.py)
+AT = (0.0, 0.0, 0.0)        # where the hull's origin lies among the rooms: set from ship.txt by main()
 OVER = 0.2                  # metres a room's box is widened, for plates that lie on a wall
 NEAR = 0.002                # nearer a face of the box than this counts as on it, not in it
 TYPES = {5121: "B", 5123: "H", 5125: "I", 5126: "f"}
@@ -150,7 +150,18 @@ def clear(path, boxes):
     return cuts
 
 
+def placed(ship):
+    """The hull's place among the room models: its "outside" line, which is in the world, less the ship's "origin"."""
+    lines = [l.split() for l in (ship / "ship.txt").read_text().splitlines()]
+    origin = next(w[1:4] for w in lines if w[:1] == ["origin"])
+    outside = next(w[2:5] for w in lines if w[:1] == ["outside"] and "/aboard_" in w[1])
+    return tuple(float(a) - float(b) for a, b in zip(outside, origin))
+
+
 def main(ship):
+    global AT
+    AT = placed(ship)
+    print("hull at", AT, "among the rooms")
     boxes = room_boxes(ship / "models")
     for path in sorted((ship / "models").glob("aboard_*.glb")):
         print(path.name, clear(path, boxes), "triangles cut,", path.stat().st_size // 1024, "KB")

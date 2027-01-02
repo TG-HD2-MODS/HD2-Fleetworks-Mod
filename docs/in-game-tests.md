@@ -1,6 +1,6 @@
 # Tests to do in the game
 
-## Waiting for a test: Shipyard Pre-Release Build 31, Flagship Pre-Release Build 26
+## Waiting for a test: Shipyard Pre-Release Build 32, Flagship Pre-Release Build 27
 
 - After swapping back to the Super Destroyer, walk to the rear: nothing invisible in the way.
 - No gray sheet over the launch bay stairs or the hangar door.
